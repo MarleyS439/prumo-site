@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://marleys439.github.io/prumo/sitemap.xml
+Sitemap: https://marleys439.github.io/prumo-site/sitemap.xml
