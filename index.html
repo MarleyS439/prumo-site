@@ -3,13 +3,18 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Prumo — App de finanças pessoais para Android (Offline e Material You)</title>
-  <meta name="description" content="Prumo: app Android gratuito de finanças pessoais offline-first, em português e Material You. Controle gastos, contas a pagar, cofres e cartões de crédito sem anúncios." />
-  <meta name="robots" content="index, follow" />
+  <title>Prumo — App de finanças pessoais para Android (Offline, grátis e sem anúncios)</title>
+  <meta name="description" content="Prumo: aplicativo Android de controle financeiro pessoal simples, leve e 100% offline. Controle gastos, contas a pagar, cofres e cartões de crédito sem cadastro e sem anúncios." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
   <link rel="canonical" href="https://marleys439.github.io/prumo-site/" />
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png" />
+  <link rel="apple-touch-icon" href="assets/icon-192.png" />
+  <link rel="manifest" href="assets/manifest.webmanifest" />
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="pt_BR" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="es_419" />
   <meta property="og:site_name" content="Prumo" />
   <meta property="og:url" content="https://marleys439.github.io/prumo-site/" />
   <meta property="og:title" content="Prumo — A ferramenta certa para alinhar suas finanças no Android" />
@@ -32,13 +37,30 @@
     "@context": "https://schema.org",
     "@graph": [
       {
+        "@type": "WebSite",
+        "name": "Prumo",
+        "alternateName": "Prumo Finanças",
+        "url": "https://marleys439.github.io/prumo-site/",
+        "inLanguage": ["pt-BR", "en", "es"]
+      },
+      {
         "@type": "SoftwareApplication",
         "name": "Prumo",
-        "operatingSystem": "Android 8.0+",
+        "url": "https://marleys439.github.io/prumo-site/",
+        "operatingSystem": "Android",
+        "softwareRequirements": "Android 8.0+",
         "applicationCategory": "FinanceApplication",
         "inLanguage": ["pt-BR", "en", "es"],
         "softwareVersion": "1.0.0",
-        "description": "App Android de finanças pessoais simples, leve e offline-first. Controle gastos, contas a pagar, cofres de economia e cartões de crédito sem anúncios.",
+        "datePublished": "2026-11-28",
+        "screenshot": [
+          "https://marleys439.github.io/prumo-site/screenshots/01-home.png",
+          "https://marleys439.github.io/prumo-site/screenshots/12-novo-lancamento.png",
+          "https://marleys439.github.io/prumo-site/screenshots/02-analise-resumo.png",
+          "https://marleys439.github.io/prumo-site/screenshots/04-cartoes.png"
+        ],
+        "featureList": "Controle de gastos e receitas offline, Contas a pagar com lembretes, Cofres de economia, Cartões de crédito, Gráficos e relatórios em PDF, Backup criptografado no Google Drive, Material You",
+        "description": "App Android de finanças pessoais simples, leve e offline-first. Controle gastos, contas a pagar, cofres de economia e cartões de crédito sem anúncios e sem cadastro obrigatório.",
         "downloadUrl": "https://play.google.com/store/apps/details?id=com.marley.prumo",
         "offers": {
           "@type": "Offer",
@@ -193,7 +215,7 @@
       <div class="android-phone">
         <div class="phone-screen">
           <div class="phone-camera" aria-hidden="true"></div>
-          <img id="hero-phone-img" src="screenshots/01-home.png" alt="Tela inicial do Prumo no Android" />
+          <img id="hero-phone-img" src="screenshots/01-home.png" alt="Tela inicial do app Prumo no Android mostrando saldo e resumo do mês" fetchpriority="high" decoding="async" />
         </div>
       </div>
 
@@ -474,7 +496,7 @@
           <div class="android-phone">
             <div class="phone-screen">
               <div class="phone-camera" aria-hidden="true"></div>
-              <img id="my-phone-img" src="screenshots/01-home.png" alt="Prévia Material You do Prumo no Android" />
+              <img id="my-phone-img" src="screenshots/01-home.png" alt="Prévia das cores dinâmicas Material You do Prumo no Android" loading="lazy" decoding="async" />
             </div>
           </div>
         </div>
@@ -538,7 +560,7 @@
           <div class="android-phone">
             <div class="phone-screen">
               <div class="phone-camera" aria-hidden="true"></div>
-              <img id="showcase-phone-img" src="screenshots/01-home.png" alt="Tela inicial do Prumo" />
+              <img id="showcase-phone-img" src="screenshots/01-home.png" alt="Tela inicial do Prumo com saldo, resumo do mês e últimas movimentações" loading="lazy" decoding="async" />
             </div>
           </div>
           <p id="showcase-caption" class="showcase-caption">Tela inicial com saldo, resumo do mês e últimas movimentações</p>

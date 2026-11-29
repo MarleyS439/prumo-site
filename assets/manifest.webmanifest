@@ -1,0 +1,22 @@
+{
+  "name": "Prumo — Finanças Pessoais no Android",
+  "short_name": "Prumo",
+  "description": "App Android de finanças pessoais simples, leve e offline-first, sem anúncios e sem cadastro obrigatório.",
+  "start_url": "/prumo-site/",
+  "display": "standalone",
+  "background_color": "#111311",
+  "theme_color": "#111311",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}

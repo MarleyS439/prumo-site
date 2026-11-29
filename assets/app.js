@@ -52,6 +52,11 @@
   };
 
   function resolveInitialLang() {
+    try {
+      const params = new URLSearchParams(window.location.search);
+      const qLang = params.get("lang");
+      if (qLang && i18nDict[qLang]) return qLang;
+    } catch (_) {}
     const saved = localStorage.getItem("prumo-lang");
     if (saved && i18nDict[saved]) return saved;
     const navLang = (navigator.language || "pt-BR").toLowerCase();
