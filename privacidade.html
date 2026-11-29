@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Prumo — Política de Privacidade</title>
-  <meta name="description" content="Política de Privacidade do aplicativo Prumo para Android: offline-first, sem servidores próprios e sem rastreadores." />
+  <meta name="description" content="Política de Privacidade do aplicativo Prumo para Android: arquitetura offline-first, sem servidores próprios, sem anúncios, sem rastreadores e em conformidade com a LGPD." />
   <meta name="robots" content="index, follow, max-image-preview:large" />
   <link rel="canonical" href="https://marleys439.github.io/prumo-site/privacidade.html" />
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
@@ -16,16 +16,37 @@
   <meta property="og:site_name" content="Prumo" />
   <meta property="og:url" content="https://marleys439.github.io/prumo-site/privacidade.html" />
   <meta property="og:title" content="Prumo — Política de Privacidade" />
-  <meta property="og:description" content="Política de Privacidade do aplicativo Prumo para Android: offline-first, sem servidores próprios e sem rastreadores." />
+  <meta property="og:description" content="Arquitetura offline-first: seus dados financeiros permanecem no seu aparelho, sem servidores próprios e sem rastreadores." />
   <meta property="og:image" content="https://marleys439.github.io/prumo-site/assets/og-banner.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:image" content="https://marleys439.github.io/prumo-site/assets/og-banner.png" />
+  <meta name="theme-color" content="#111311" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Roboto+Mono:wght@500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="assets/styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Início",
+        "item": "https://marleys439.github.io/prumo-site/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Política de Privacidade",
+        "item": "https://marleys439.github.io/prumo-site/privacidade.html"
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
   <nav class="nav">
@@ -63,66 +84,87 @@
   </nav>
 
   <main class="legal">
-    <a class="back" href="index.html">← Voltar</a>
+    <a class="back" href="index.html">← Voltar para a página inicial</a>
     <h1>Política de Privacidade</h1>
-    <p class="updated">Última atualização: 28 de novembro de 2026</p>
+    <p class="updated">Última atualização: 29 de novembro de 2026 · Aplicável ao app Prumo (com.marley.prumo)</p>
 
-    <p>Esta política descreve como o aplicativo <strong>Prumo</strong> ("app") trata as suas
-    informações. O Prumo é um app de finanças pessoais <strong>offline-first</strong>: seus
-    dados ficam no seu dispositivo e <strong>não temos servidores próprios</strong> que recebam
-    ou armazenem suas informações financeiras.</p>
+    <div class="legal-highlights">
+      <div class="legal-card">
+        <strong>0 servidores próprios</strong>
+        <span>Seus lançamentos, saldos, cartões e cofres ficam gravados exclusivamente no seu dispositivo.</span>
+      </div>
+      <div class="legal-card">
+        <strong>0 anúncios e 0 rastreadores</strong>
+        <span>Não integramos SDKs de publicidade, telemetria comportamental ou análise de perfil.</span>
+      </div>
+      <div class="legal-card">
+        <strong>Sem vínculo bancário</strong>
+        <span>Não solicitamos senhas de banco, CPF, tokens financeiros ou criação de conta obrigatória.</span>
+      </div>
+      <div class="legal-card">
+        <strong>Controle total pelo usuário</strong>
+        <span>Você escolhe se quer apenas uso local, exportação manual ou backup cifrado no seu Google Drive.</span>
+      </div>
+    </div>
 
-    <h2>1. Quem é o responsável</h2>
-    <p>O app é de propriedade de <strong>Marley</strong> ("nós"). Para contato sobre privacidade,
-    use o canal de suporte informado na página do app na Google Play.</p>
+    <p>Esta Política de Privacidade descreve como o aplicativo <strong>Prumo</strong> ("app") trata informações no Android, em transparência com os usuários e em conformidade com a <strong>Lei Geral de Proteção de Dados (LGPD — Lei nº 13.709/2018)</strong>.</p>
 
-    <h2>2. Quais dados são tratados</h2>
+    <h2>1. Controlador e canal de contato</h2>
+    <p>O aplicativo Prumo é desenvolvido e mantido por <strong>Marley</strong> ("Desenvolvedor"). Para dúvidas, solicitações ou esclarecimentos relacionados à privacidade, utilize o e-mail de contato/suporte exibido na ficha oficial do aplicativo na Google Play Store.</p>
+
+    <h2>2. Quais dados são tratados e onde ficam salvos</h2>
+    <h3>2.1 Dados armazenados localmente no seu aparelho</h3>
     <ul>
-      <li><strong>Dados financeiros que você insere</strong> (contas, categorias, lançamentos,
-      cofres, cartões, lembretes): ficam <strong>somente no seu dispositivo</strong>, em banco
-      de dados local.</li>
-      <li><strong>Preferências do app</strong> (tema, idioma, PIN, nome de perfil): armazenadas
-      localmente.</li>
-      <li><strong>Não</strong> coletamos dados de uso/analytics nem rastreamos você, e
-      <strong>não</strong> vendemos ou compartilhamos seus dados.</li>
+      <li><strong>Registros financeiros inseridos por você:</strong> contas/carteiras, categorias, gastos, receitas, transferências, contas a pagar, lembretes, cofres de economia, cartões de crédito e observações. Todos permanecem <strong>somente no banco de dados local</strong> (SQLite/Room) do seu dispositivo Android.</li>
+      <li><strong>Preferências do aplicativo:</strong> idioma, tema claro/escuro, nome de perfil, avatar, horários de lembretes e configurações de PIN/biometria são armazenados localmente no dispositivo.</li>
     </ul>
 
-    <h2>3. Backup no Google Drive (opcional)</h2>
-    <p>Se você ativar o backup no Google Drive, o app usa a sua conta Google para salvar o
-    arquivo de backup <strong>no seu próprio Drive</strong>. O arquivo pode ser
-    <strong>criptografado com uma senha</strong> definida por você. Não temos acesso ao conteúdo
-    do seu Drive. O uso do Google Drive segue a
-    <a href="https://policies.google.com/privacy">Política de Privacidade do Google</a>.</p>
-
-    <h2>4. Compras e assinaturas</h2>
-    <p>As compras do <strong>Prumo Pro</strong> são processadas pelo <strong>Google Play
-    Billing</strong>. Não recebemos nem armazenamos dados de pagamento (cartão, etc.) — isso é
-    tratado pelo Google.</p>
-
-    <h2>5. Verificação de integridade</h2>
-    <p>Para prevenir cópias não autorizadas, o app pode verificar a integridade da instalação
-    (assinatura/origem), sem coletar dados pessoais nesse processo.</p>
-
-    <h2>6. Permissões</h2>
+    <h3>2.2 Dados que NÃO coletamos</h3>
     <ul>
-      <li><strong>Notificações</strong>: lembretes de contas a pagar e de fechamento de cartão.</li>
-      <li><strong>Biometria</strong>: desbloqueio opcional do app.</li>
-      <li><strong>Acesso a arquivos/Drive</strong>: apenas para exportar/importar backups quando
-      você solicita.</li>
+      <li>Não coletamos dados de uso, eventos de telemetria ou métricas comportamentais (*analytics*).</li>
+      <li>Não exibimos anúncios e não utilizamos SDKs de redes publicitárias.</li>
+      <li>Não acessamos localização precisa, lista de contatos, SMS, chamadas nem credenciais bancárias.</li>
+      <li>Não vendemos, alugamos ou compartilhamos dados de usuários com terceiros.</li>
     </ul>
 
-    <h2>7. Retenção e exclusão</h2>
-    <p>Como os dados ficam no seu dispositivo, você pode apagá-los a qualquer momento usando a
-    opção de <strong>zerar dados</strong> dentro do app ou <strong>desinstalando</strong> o
-    aplicativo. Backups salvos por você no Drive devem ser removidos por você.</p>
+    <h2>3. Backup local e no Google Drive (opcional)</h2>
+    <p>Por padrão, nenhum dado sai do seu celular. Caso você escolha utilizar os recursos de backup:</p>
+    <ul>
+      <li><strong>Exportação / backup local:</strong> você seleciona manualmente a pasta ou aplicativo de destino no Android para salvar seu arquivo de backup ou relatório (PDF, CSV ou texto).</li>
+      <li><strong>Backup no Google Drive (Prumo Pro):</strong> mediante sua autorização explícita via conta Google, o app envia o arquivo de backup diretamente do seu aparelho para o <strong>seu próprio Google Drive</strong>, acessando apenas os arquivos criados pelo próprio aplicativo.</li>
+      <li><strong>Criptografia por senha:</strong> o backup pode ser protegido com criptografia baseada em uma senha definida por você. O Desenvolvedor não tem acesso ao seu Drive nem à sua senha de backup. O serviço do Google Drive é regido pela <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Política de Privacidade do Google</a>.</li>
+    </ul>
 
-    <h2>8. Crianças</h2>
-    <p>O app não é direcionado a menores de 13 anos e não coleta intencionalmente dados dessas
-    pessoas.</p>
+    <h2>4. Compras, assinaturas e Google Play Billing</h2>
+    <p>A aquisição dos planos do <strong>Prumo Pro</strong> (Mensal, Anual ou Vitalício) é processada integralmente pelo <strong>Google Play Billing</strong>. O Prumo não coleta, não processa e não armazena números de cartão de crédito, dados de faturamento ou documentos fiscais — essas informações são tratadas exclusivamente pelo Google conforme os termos da Google Play.</p>
 
-    <h2>9. Alterações</h2>
-    <p>Podemos atualizar esta política. Mudanças relevantes serão indicadas pela data de
-    atualização acima.</p>
+    <h2>5. Verificação de integridade da instalação</h2>
+    <p>Para proteger o aplicativo contra adulterações ou cópias não autorizadas, o app pode verificar a integridade e a assinatura da instalação junto aos serviços do Google Play, sem coletar ou armazenar dados pessoais financeiros nesse processo.</p>
+
+    <h2>6. Permissões do Android e suas finalidades</h2>
+    <ul>
+      <li><strong>Notificações:</strong> usadas apenas para lembretes locais configurados por você (contas a pagar, fechamento de fatura, lembrete diário ou de cofre).</li>
+      <li><strong>Biometria:</strong> usada localmente pelo sistema Android caso você ative o desbloqueio biométrico opcional do app; o Prumo não tem acesso aos seus dados biométricos brutos.</li>
+      <li><strong>Acesso a arquivos / seletor de documentos:</strong> utilizado exclusivamente quando você solicita exportar relatórios (PDF/CSV/texto) ou exportar/restaurar um arquivo de backup.</li>
+      <li><strong>Internet (opcional):</strong> utilizada apenas para validação de compras no Google Play Billing e, se ativado por você, sincronização com o seu Google Drive. O uso central do app funciona 100% offline.</li>
+    </ul>
+
+    <h2>7. Segurança no dispositivo</h2>
+    <p>O Prumo oferece recursos adicionais de proteção local — <strong>PIN</strong>, <strong>Biometria</strong> e <strong>Bloqueio de captura de tela</strong> (que impede prints e gravações de tela dentro do app). Você também é responsável por manter o aparelho protegido e guardar com segurança a senha definida para backups criptografados.</p>
+
+    <h2>8. Retenção, portabilidade e exclusão de dados (LGPD)</h2>
+    <p>Como não mantemos cópia dos seus dados financeiros em servidores externos, você exerce controle direto e imediato sobre eles:</p>
+    <ul>
+      <li><strong>Portabilidade:</strong> exporte seu histórico a qualquer momento em backup, CSV, PDF ou texto.</li>
+      <li><strong>Exclusão total no aparelho:</strong> utilize a opção <strong>Zerar dados</strong> dentro de <em>Ajustes → Zona de Perigo (Avançado)</em> ou desinstale o aplicativo.</li>
+      <li><strong>Exclusão na nuvem:</strong> caso tenha salvo backups no seu Google Drive ou em pastas locais, você pode apagá-los diretamente pelo Google Drive ou gerenciador de arquivos.</li>
+    </ul>
+
+    <h2>9. Público-alvo e menores de idade</h2>
+    <p>O Prumo não é direcionado a menores de 13 anos e não coleta intencionalmente informações pessoais de crianças.</p>
+
+    <h2>10. Alterações nesta política</h2>
+    <p>Esta Política de Privacidade pode ser atualizada para refletir melhorias no aplicativo ou exigências legais. Alterações relevantes serão indicadas pela atualização da data no topo desta página.</p>
 
     <p class="legal-copy">© 2026 Marley. Todos os direitos reservados.</p>
   </main>

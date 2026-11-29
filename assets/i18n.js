@@ -39,8 +39,8 @@
         s1Desc: "Banco local offline-first no seu aparelho",
         s2Title: "Nativo em Jetpack Compose",
         s2Desc: "Rápido, leve e fluido até em aparelhos simples",
-        s3Title: "Sem anúncios nem spam",
-        s3Desc: "Sem banners, pop-ups ou ofertas de empréstimo",
+        s3Title: "Zero anúncios",
+        s3Desc: "Sem banners, pop-ups ou rastreadores",
         s4Title: "Material 3 completo",
         s4Desc: "Acompanha o tema claro ou escuro do Android"
       },
@@ -223,8 +223,8 @@
         s1Desc: "Offline-first local database on your device",
         s2Title: "Native Jetpack Compose",
         s2Desc: "Fast, lightweight, and smooth on any Android phone",
-        s3Title: "No ads or spam",
-        s3Desc: "No banners, pop-ups, or loan push offers",
+        s3Title: "Zero ads",
+        s3Desc: "No banners, pop-ups, or analytics trackers",
         s4Title: "Full Material 3",
         s4Desc: "Adapts to your Android light or dark system theme"
       },
@@ -407,8 +407,8 @@
         s1Desc: "Base local offline-first en tu teléfono",
         s2Title: "Nativo en Jetpack Compose",
         s2Desc: "Rápido, ligero y fluido en cualquier Android",
-        s3Title: "Sin anuncios ni spam",
-        s3Desc: "Sin banners, ventanas emergentes ni ofertas de crédito",
+        s3Title: "Cero anuncios",
+        s3Desc: "Sin banners, ventanas emergentes ni rastreadores",
         s4Title: "Material 3 completo",
         s4Desc: "Se adapta al tema claro u oscuro de Android"
       },
