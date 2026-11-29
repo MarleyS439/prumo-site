@@ -7,7 +7,7 @@
 **A ferramenta certa para alinhar suas finanças no Android.**
 
 [![Site](https://img.shields.io/badge/Site-GitHub%20Pages-00648A)](https://marleys439.github.io/prumo-site/)
-[![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84)](https://play.google.com/store/apps/details?id=com.marley.prumo)
+[![Android](https://img.shields.io/badge/Android-9.0%2B-3DDC84)](https://play.google.com/store/apps/details?id=com.marley.prumo)
 [![Idiomas](https://img.shields.io/badge/Idiomas-PT%20%C2%B7%20EN%20%C2%B7%20ES-7FD4F5)](https://marleys439.github.io/prumo-site/)
 
 </div>

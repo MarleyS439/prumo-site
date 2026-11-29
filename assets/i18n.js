@@ -20,7 +20,7 @@
         light: "Tema claro"
       },
       hero: {
-        pill: "Android 8.0+ · Material You · Offline-first",
+        pill: "Android 9.0+ · Material You · Offline-first",
         titleStart: "Saiba para onde vai seu dinheiro — ",
         titleAccent: "sem entregar sua privacidade.",
         lead: "Registre gastos em segundos no Android, evite atrasos com alertas de contas e veja quanto sobra no mês. Tudo 100% offline, sem anúncios e sem pedir senha do seu banco.",
@@ -204,7 +204,7 @@
         light: "Light theme"
       },
       hero: {
-        pill: "Android 8.0+ · Material You · Offline-first",
+        pill: "Android 9.0+ · Material You · Offline-first",
         titleStart: "Know where your money goes — ",
         titleAccent: "without giving up your privacy.",
         lead: "Log expenses in seconds on Android, avoid late fees with bill reminders, and see what is left each month. 100% offline, zero ads, and never asks for your bank login.",
@@ -388,7 +388,7 @@
         light: "Tema claro"
       },
       hero: {
-        pill: "Android 8.0+ · Material You · Offline-first",
+        pill: "Android 9.0+ · Material You · Offline-first",
         titleStart: "Descubre adónde va tu dinero — ",
         titleAccent: "sin entregar tu privacidad.",
         lead: "Registra gastos en segundos en Android, evita retrasos con avisos de vencimiento y controla lo que te queda al mes. 100% offline, sin anuncios y sin pedir claves de tu banco.",
