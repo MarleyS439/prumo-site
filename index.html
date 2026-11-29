@@ -1,0 +1,755 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prumo — App de finanças pessoais para Android (Offline e Material You)</title>
+  <meta name="description" content="Prumo: app Android gratuito de finanças pessoais offline-first, em português e Material You. Controle gastos, contas a pagar, cofres e cartões de crédito sem anúncios." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://marleys439.github.io/prumo/" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:site_name" content="Prumo" />
+  <meta property="og:url" content="https://marleys439.github.io/prumo/" />
+  <meta property="og:title" content="Prumo — A ferramenta certa para alinhar suas finanças no Android" />
+  <meta property="og:description" content="Controle financeiro pessoal simples, leve, offline-first e sem anúncios, feito nativamente para Android em Material You." />
+  <meta property="og:image" content="https://marleys439.github.io/prumo/screenshots/01-home.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#111311" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Roboto+Mono:wght@500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Prumo",
+        "operatingSystem": "Android 8.0+",
+        "applicationCategory": "FinanceApplication",
+        "inLanguage": ["pt-BR", "en", "es"],
+        "softwareVersion": "1.0.0",
+        "description": "App Android de finanças pessoais simples, leve e offline-first. Controle gastos, contas a pagar, cofres de economia e cartões de crédito sem anúncios.",
+        "downloadUrl": "https://play.google.com/store/apps/details?id=com.marley.prumo",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "BRL"
+        },
+        "author": {
+          "@type": "Person",
+          "name": "Marley",
+          "url": "https://github.com/MarleyS439"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "O Prumo funciona 100% sem internet?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sim. O Prumo é totalmente offline-first: todos os seus lançamentos, contas e cofres funcionam mesmo sem Wi-Fi ou dados móveis, salvos localmente no seu celular Android."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Preciso criar conta ou conectar meu banco?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Não. O app não exige cadastro, e-mail, senha, CPF nem conexão com banco, além de ter zero anúncios e zero rastreadores."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Onde meus dados ficam salvos? Eu escolho?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sim, você escolhe onde guardar seus dados. Por padrão tudo fica apenas no banco local do seu aparelho, sem servidores próprios. Quando quiser, você pode exportar um backup para o local que preferir no celular ou ativar o backup criptografado opcional direto no seu próprio Google Drive (Pro)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "O que o Prumo Pro desbloqueia?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "O Prumo Pro libera cartões de crédito com fechamento automático de fatura, gráficos e insights do mês, relatórios em PDF, limites por categoria, transferências e backup criptografado no Google Drive."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body data-page="home">
+
+  <!-- Top App Bar -->
+  <nav class="nav">
+    <div class="container">
+      <a class="brand" href="#">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="32" height="32" viewBox="0 0 1024 1024">
+            <rect width="1024" height="1024" fill="#F2F7FB" />
+            <g transform="translate(512 512) scale(1.12) translate(-512 -512)">
+              <rect x="292" y="290" width="440" height="270" rx="64" fill="#00648A" />
+              <rect x="292" y="356" width="440" height="270" rx="64" fill="#32A8D4" />
+              <rect x="292" y="422" width="440" height="312" rx="68" fill="#7FD4F5" />
+              <rect x="352" y="558" width="144" height="40" rx="20" fill="#00648A" opacity="0.22" />
+              <rect x="572" y="514" width="160" height="128" rx="64" fill="#F2F7FB" />
+              <circle cx="638" cy="578" r="42" fill="#F9BC15" />
+            </g>
+          </svg>
+        </span>
+        Prumo
+      </a>
+
+      <div class="nav-right">
+        <div class="nav-links">
+          <a href="#privacidade" data-i18n="nav.privacy">Privacidade</a>
+          <a href="#recursos" data-i18n="nav.features">Recursos</a>
+          <a href="#material-you" data-i18n="nav.materialYou">Material You</a>
+          <a href="#telas" data-i18n="nav.screens">Telas</a>
+          <a href="#planos" data-i18n="nav.plans">Planos</a>
+          <a href="guia.html" data-i18n="nav.guide">Guia</a>
+        </div>
+        <div class="lang-switch" role="group" aria-label="Idioma / Language">
+          <button type="button" class="lang-btn active" data-lang="pt-BR" aria-pressed="true">PT</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+          <button type="button" class="lang-btn" data-lang="es" aria-pressed="false">ES</button>
+        </div>
+        <div class="palette-dots" role="group" aria-label="Cores Material You">
+          <button type="button" class="palette-dot sky active" data-palette="azul" title="Material You: Azul" aria-label="Paleta Azul"></button>
+          <button type="button" class="palette-dot lavender" data-palette="roxo" title="Material You: Roxo" aria-label="Paleta Roxo"></button>
+          <button type="button" class="palette-dot emerald" data-palette="verde" title="Material You: Verde" aria-label="Paleta Verde"></button>
+          <button type="button" class="palette-dot amarelo" data-palette="amarelo" title="Material You: Amarelo" aria-label="Paleta Amarelo"></button>
+          <button type="button" class="palette-dot laranja" data-palette="laranja" title="Material You: Laranja" aria-label="Paleta Laranja"></button>
+          <button type="button" class="palette-dot rosa" data-palette="rosa" title="Material You: Rosa" aria-label="Paleta Rosa"></button>
+          <button type="button" class="palette-dot vermelho" data-palette="vermelho" title="Material You: Vermelho" aria-label="Paleta Vermelho"></button>
+        </div>
+        <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Alternar tema claro e escuro">
+          <svg id="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+          </svg>
+          <svg id="icon-moon" class="is-hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+          </svg>
+          <span id="theme-label" data-i18n="theme.dark">Tema escuro</span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header class="hero container">
+    <div class="hero-copy">
+      <div class="android-pill">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M17.6 9.48l1.84-3.18c.16-.31.04-.69-.26-.85-.29-.15-.65-.06-.83.22l-1.88 3.24a11.43 11.43 0 0 0-8.94 0L5.65 5.67c-.19-.28-.54-.37-.83-.22-.3.16-.42.54-.26.85l1.84 3.18C3.83 10.97 2.13 13.71 2 17h20c-.13-3.29-1.83-6.03-4.4-7.52zM8.5 14.5a1 1 0 1 1 0-2 1 1 0 0 1 0 2zm7 0a1 1 0 1 1 0-2 1 1 0 0 1 0 2z"/>
+        </svg>
+        <span data-i18n="hero.pill">Android 8.0+ · Material You · Offline-first</span>
+      </div>
+
+      <h1><span data-i18n="hero.titleStart">Saiba para onde vai seu dinheiro — </span><span class="accent" data-i18n="hero.titleAccent">sem entregar sua privacidade.</span></h1>
+
+      <p class="lead" data-i18n="hero.lead">
+        Registre gastos em segundos no Android, evite atrasos com alertas de contas e veja quanto sobra no mês.
+        Tudo 100% offline, sem anúncios e sem pedir senha do seu banco.
+      </p>
+
+      <div class="cta">
+        <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.marley.prumo" target="_blank" rel="noopener noreferrer">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M3.61 1.814L13.793 12 3.61 22.186a1.75 1.75 0 0 1-.61-1.33V3.144c0-.517.224-.994.61-1.33zm11.244 11.246l2.63 2.63-11.09 6.322 8.46-8.952zm3.78-1.918l2.74 1.56c.83.473.83 1.663 0 2.136l-2.74 1.56-2.88-2.88 2.88-2.376zm-4.9-2.202L5.394 1.988l11.09 6.322-2.75 2.63z"/>
+          </svg>
+          <span data-i18n="hero.ctaPlay">Baixar grátis no Google Play</span>
+        </a>
+        <a class="btn btn-tonal" href="#telas" data-i18n="hero.ctaScreens">Ver o app por dentro</a>
+        <a class="btn btn-tonal" href="#planos" data-i18n="hero.ctaPlans">Planos Pro</a>
+      </div>
+
+      <p class="hero-trust" data-i18n="hero.trust">Sem cadastro obrigatório · Sem rastreadores · Dados salvos só no seu celular</p>
+
+      <div class="spec-strip">
+        <span class="spec-chip mono">Kotlin + Jetpack Compose</span>
+        <span class="spec-chip">PT-BR · EN · ES</span>
+        <span class="spec-chip" data-i18n="hero.specTheme">Tema claro e escuro</span>
+        <span class="spec-chip version mono">v1.0.0</span>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="android-phone">
+        <div class="phone-screen">
+          <div class="phone-camera" aria-hidden="true"></div>
+          <img id="hero-phone-img" src="screenshots/01-home.png" alt="Tela inicial do Prumo no Android" />
+        </div>
+      </div>
+
+      <div class="hero-quick-tabs" aria-label="Prévia rápida de telas">
+        <button type="button" class="quick-tab active" data-src="screenshots/01-home.png" data-alt="Tela inicial do Prumo" data-i18n="hero.tabHome">Início</button>
+        <button type="button" class="quick-tab" data-src="screenshots/02-analise-resumo.png" data-alt="Análise e insights do mês" data-i18n="hero.tabAnalysis">Análise</button>
+        <button type="button" class="quick-tab" data-src="screenshots/04-cartoes.png" data-alt="Cartões de crédito" data-i18n="hero.tabCards">Cartões</button>
+        <button type="button" class="quick-tab" data-src="screenshots/05-cofres.png" data-alt="Cofres de economia" data-i18n="hero.tabVaults">Cofres</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Android Engineering & Privacy Strip -->
+  <div class="android-strip">
+    <div class="container android-strip-grid">
+      <div class="strip-item">
+        <div class="strip-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+          </svg>
+        </div>
+        <div>
+          <strong data-i18n="strip.s1Title">Seus dados no seu aparelho</strong>
+          <span data-i18n="strip.s1Desc">Banco local offline-first, sem servidor próprio</span>
+        </div>
+      </div>
+
+      <div class="strip-item">
+        <div class="strip-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+          </svg>
+        </div>
+        <div>
+          <strong data-i18n="strip.s2Title">Nativo em Jetpack Compose</strong>
+          <span data-i18n="strip.s2Desc">Rápido, leve e fluido até em aparelhos simples</span>
+        </div>
+      </div>
+
+      <div class="strip-item">
+        <div class="strip-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="3" width="18" height="18" rx="4"/>
+            <path d="M9 12l2 2 4-4"/>
+          </svg>
+        </div>
+        <div>
+          <strong data-i18n="strip.s3Title">Zero anúncios</strong>
+          <span data-i18n="strip.s3Desc">Sem banners, pop-ups ou rastreadores</span>
+        </div>
+      </div>
+
+      <div class="strip-item">
+        <div class="strip-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"/>
+            <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2"/>
+          </svg>
+        </div>
+        <div>
+          <strong data-i18n="strip.s4Title">Material 3 completo</strong>
+          <span data-i18n="strip.s4Desc">Acompanha o tema claro ou escuro do Android</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Privacidade Real & Dados -->
+  <section id="privacidade" class="privacy-section">
+    <div class="container privacy-grid">
+      <div>
+        <div class="eyebrow" data-i18n="privacy.eyebrow">Privacidade real</div>
+        <h2 class="display-font" data-i18n="privacy.title">Organize suas finanças sem expor sua vida bancária</h2>
+        <p class="lead" data-i18n="privacy.subtitle">
+          Muita gente evita apps financeiros por não querer conectar contas bancárias, criar cadastros ou lidar com propaganda invasiva. O Prumo segue o caminho oposto: simplicidade no uso e privacidade por arquitetura.
+        </p>
+        <div class="stat-callout">
+          <div class="stat-callout-num" data-i18n="privacy.statNum">45% a 48% dos brasileiros</div>
+          <p data-i18n="privacy.statDesc">não adotam um método estruturado para controlar os próprios gastos — e muitos ainda tentam controlar tudo de cabeça.</p>
+          <span class="stat-source" data-i18n="privacy.statSource">Fonte: levantamentos de educação financeira da CNDL / SPC Brasil</span>
+        </div>
+      </div>
+
+      <div class="privacy-proof-grid">
+        <div class="proof-card">
+          <div class="proof-metric" data-i18n="privacy.p1Metric">0</div>
+          <h3 data-i18n="privacy.p1Title">Servidores próprios</h3>
+          <p data-i18n="privacy.p1Desc">Seus lançamentos ficam somente no banco local do seu celular.</p>
+        </div>
+        <div class="proof-card">
+          <div class="proof-metric" data-i18n="privacy.p2Metric">0</div>
+          <h3 data-i18n="privacy.p2Title">Anúncios ou rastreadores</h3>
+          <p data-i18n="privacy.p2Desc">Sem SDKs de publicidade, sem analytics e sem venda de perfil.</p>
+        </div>
+        <div class="proof-card">
+          <div class="proof-metric" data-i18n="privacy.p3Metric">0</div>
+          <h3 data-i18n="privacy.p3Title">Senhas de banco ou CPF</h3>
+          <p data-i18n="privacy.p3Desc">Baixe, abra e comece a registrar em segundos, sem login.</p>
+        </div>
+        <div class="proof-card">
+          <div class="proof-metric" data-i18n="privacy.p4Metric">100%</div>
+          <h3 data-i18n="privacy.p4Title">Sob seu controle</h3>
+          <p data-i18n="privacy.p4Desc">Desbloqueio por biometria/PIN e backup cifrado opcional no seu Drive.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Recursos -->
+  <section id="recursos">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow" data-i18n="features.eyebrow">Recursos</div>
+        <h2 data-i18n="features.title">Tudo para manter o equilíbrio do mês</h2>
+        <p data-i18n="features.subtitle">O essencial para organizar o dia a dia é gratuito. Quando precisar de mais profundidade, o Prumo Pro libera o pacote completo.</p>
+      </div>
+
+      <div class="features-grid">
+        <article class="m3-card">
+          <div class="m3-card-top">
+            <div class="icon-box green">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+              </svg>
+            </div>
+            <span class="free-badge" data-i18n="features.freeBadge">GRÁTIS</span>
+          </div>
+          <h3 data-i18n="features.c1Title">Gastos e receitas</h3>
+          <p data-i18n="features.c1Desc">Lançamento rápido com teclado numérico próprio, categorias com ícones e saldo atualizado em tempo real.</p>
+        </article>
+
+        <article class="m3-card">
+          <div class="m3-card-top">
+            <div class="icon-box">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+                <line x1="16" y1="2" x2="16" y2="6"/>
+                <line x1="8" y1="2" x2="8" y2="6"/>
+                <line x1="3" y1="10" x2="21" y2="10"/>
+              </svg>
+            </div>
+            <span class="free-badge" data-i18n="features.freeBadge">GRÁTIS</span>
+          </div>
+          <h3 data-i18n="features.c2Title">Contas a pagar</h3>
+          <p data-i18n="features.c2Desc">Cadastre boletos e contas fixas e receba notificações locais no Android antes do vencimento.</p>
+        </article>
+
+        <article class="m3-card">
+          <div class="m3-card-top">
+            <div class="icon-box green">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M19 5c-1.5 0-2.8 1.4-3 2-3.5-1.5-11-.3-11 5 0 1.8 0 3 2 4.5V20h4v-2h3v2h4v-4c1-.5 1.7-1 2-2h2v-4h-2c0-1-.5-1.5-1-2z"/>
+                <path d="M2 9v1c0 1.1.9 2 2 2h1"/>
+              </svg>
+            </div>
+            <span class="free-badge" data-i18n="features.freeBadge">GRÁTIS</span>
+          </div>
+          <h3 data-i18n="features.c3Title">Cofres de economia</h3>
+          <p data-i18n="features.c3Desc">Crie metas financeiras, guarde aos poucos e visualize quanto falta para alcançar cada objetivo.</p>
+        </article>
+
+        <article class="m3-card">
+          <div class="m3-card-top">
+            <div class="icon-box gold">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="1" y="4" width="22" height="16" rx="2" ry="2"/>
+                <line x1="1" y1="10" x2="23" y2="10"/>
+              </svg>
+            </div>
+            <span class="pro-badge">PRO</span>
+          </div>
+          <h3 data-i18n="features.c4Title">Cartões de crédito</h3>
+          <p data-i18n="features.c4Desc">Controle de limite, fechamento de fatura com alerta e lançamento automático em contas a pagar.</p>
+        </article>
+
+        <article class="m3-card">
+          <div class="m3-card-top">
+            <div class="icon-box gold">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="18" y1="20" x2="18" y2="10"/>
+                <line x1="12" y1="20" x2="12" y2="4"/>
+                <line x1="6" y1="20" x2="6" y2="14"/>
+              </svg>
+            </div>
+            <span class="pro-badge">PRO</span>
+          </div>
+          <h3 data-i18n="features.c5Title">Gráficos, insights e PDF</h3>
+          <p data-i18n="features.c5Desc">Entenda para onde o dinheiro vai com insights automáticos, comparativos mensais e relatórios em PDF.</p>
+        </article>
+
+        <article class="m3-card">
+          <div class="m3-card-top">
+            <div class="icon-box gold">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
+                <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+              </svg>
+            </div>
+            <span class="pro-badge">PRO</span>
+          </div>
+          <h3 data-i18n="features.c6Title">Backup criptografado</h3>
+          <p data-i18n="features.c6Desc">Exporte e sincronize seus dados com criptografia local na sua própria conta do Google Drive.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Material You Interactive Playground -->
+  <section id="material-you" class="my-studio">
+    <div class="container">
+      <div class="my-layout">
+        <div>
+          <div class="section-head">
+            <div class="eyebrow" data-i18n="materialYou.eyebrow">Material You interativo</div>
+            <h2 data-i18n="materialYou.title">A cor do seu celular, direto no app</h2>
+            <p data-i18n="materialYou.subtitle">No Android, o Prumo adapta botões, cartões e destaques à cor do seu papel de parede. Toque nas cores abaixo e veja o tema mudar na hora:</p>
+          </div>
+
+          <div class="my-controls-card">
+            <div class="my-controls-head">
+              <span class="my-controls-label" data-i18n="materialYou.wallpaperLabel">Cor do papel de parede</span>
+              <div class="my-mode-switch" role="group" aria-label="Modo claro ou escuro">
+                <button type="button" class="my-mode-btn active" data-mode="dark" aria-pressed="true" data-i18n="materialYou.modeDark">Escuro</button>
+                <button type="button" class="my-mode-btn" data-mode="light" aria-pressed="false" data-i18n="materialYou.modeLight">Claro</button>
+              </div>
+            </div>
+
+            <div class="swatch-grid" role="group" aria-label="Cores Material You">
+              <button type="button" class="swatch-btn active" data-palette="azul" aria-pressed="true">
+                <span class="swatch-circle azul" aria-hidden="true"></span>
+                <span data-i18n="materialYou.cAzul">Azul</span>
+              </button>
+              <button type="button" class="swatch-btn" data-palette="roxo" aria-pressed="false">
+                <span class="swatch-circle roxo" aria-hidden="true"></span>
+                <span data-i18n="materialYou.cRoxo">Roxo</span>
+              </button>
+              <button type="button" class="swatch-btn" data-palette="verde" aria-pressed="false">
+                <span class="swatch-circle verde" aria-hidden="true"></span>
+                <span data-i18n="materialYou.cVerde">Verde</span>
+              </button>
+              <button type="button" class="swatch-btn" data-palette="amarelo" aria-pressed="false">
+                <span class="swatch-circle amarelo" aria-hidden="true"></span>
+                <span data-i18n="materialYou.cAmarelo">Amarelo</span>
+              </button>
+              <button type="button" class="swatch-btn" data-palette="laranja" aria-pressed="false">
+                <span class="swatch-circle laranja" aria-hidden="true"></span>
+                <span data-i18n="materialYou.cLaranja">Laranja</span>
+              </button>
+              <button type="button" class="swatch-btn" data-palette="rosa" aria-pressed="false">
+                <span class="swatch-circle rosa" aria-hidden="true"></span>
+                <span data-i18n="materialYou.cRosa">Rosa</span>
+              </button>
+              <button type="button" class="swatch-btn" data-palette="vermelho" aria-pressed="false">
+                <span class="swatch-circle vermelho" aria-hidden="true"></span>
+                <span data-i18n="materialYou.cVermelho">Vermelho</span>
+              </button>
+            </div>
+
+            <div class="my-controls-head">
+              <span class="my-controls-label" data-i18n="materialYou.screenLabel">Testar tela</span>
+            </div>
+
+            <div class="my-screen-tabs" role="group" aria-label="Telas para testar">
+              <button type="button" class="my-screen-tab active" data-src="screenshots/01-home.png" data-i18n="materialYou.tHome">Início</button>
+              <button type="button" class="my-screen-tab" data-src="screenshots/12-novo-lancamento.png" data-i18n="materialYou.tEntry">Lançar +</button>
+              <button type="button" class="my-screen-tab" data-src="screenshots/02-analise-resumo.png" data-i18n="materialYou.tAnalysis">Análise</button>
+              <button type="button" class="my-screen-tab" data-src="screenshots/04-cartoes.png" data-i18n="materialYou.tCards">Cartões</button>
+              <button type="button" class="my-screen-tab" data-src="screenshots/05-cofres.png" data-i18n="materialYou.tVaults">Cofres</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="my-stage">
+          <div class="my-badge-live">
+            <span class="my-badge-dot" aria-hidden="true"></span>
+            <span id="my-live-text">Estilo ativo: Azul · Escuro</span>
+          </div>
+          <div class="android-phone">
+            <div class="phone-screen">
+              <div class="phone-camera" aria-hidden="true"></div>
+              <img id="my-phone-img" src="screenshots/01-home.png" alt="Prévia Material You do Prumo no Android" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive App Showcase -->
+  <section id="telas" class="showcase-section">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow" data-i18n="showcase.eyebrow">Por dentro do app</div>
+        <h2 data-i18n="showcase.title">Interface Material 3 pensada para o dia a dia</h2>
+        <p data-i18n="showcase.subtitle">Clique nas telas abaixo para navegar pelo aplicativo como se estivesse no celular.</p>
+      </div>
+
+      <div class="showcase-layout">
+        <div class="showcase-list" role="tablist" aria-label="Telas do Prumo">
+          <button type="button" class="screen-btn active" data-src="screenshots/01-home.png" data-caption="Tela inicial com saldo, resumo do mês e últimas movimentações" data-caption-key="showcase.s1Cap">
+            <span class="screen-title"><span data-i18n="showcase.s1Title">Início</span></span>
+            <span class="screen-desc" data-i18n="showcase.s1Desc">Saldo do mês, entradas, saídas e acesso rápido ao botão +.</span>
+          </button>
+
+          <button type="button" class="screen-btn" data-src="screenshots/12-novo-lancamento.png" data-caption="Novo lançamento com teclado numérico e categorias" data-caption-key="showcase.s2Cap">
+            <span class="screen-title"><span data-i18n="showcase.s2Title">Novo lançamento</span></span>
+            <span class="screen-desc" data-i18n="showcase.s2Desc">Registre gasto, receita ou transferência em poucos toques.</span>
+          </button>
+
+          <button type="button" class="screen-btn" data-src="screenshots/02-analise-resumo.png" data-caption="Resumo mensal e Insights do Prumo (Pro)" data-caption-key="showcase.s3Cap">
+            <span class="screen-title"><span data-i18n="showcase.s3Title">Análise &amp; Insights</span> <span class="pro-badge">PRO</span></span>
+            <span class="screen-desc" data-i18n="showcase.s3Desc">Maior categoria de gasto, média diária e balanço do período.</span>
+          </button>
+
+          <button type="button" class="screen-btn" data-src="screenshots/03-analise-graficos.png" data-caption="Gráficos de distribuição e evolução por período" data-caption-key="showcase.s4Cap">
+            <span class="screen-title"><span data-i18n="showcase.s4Title">Gráficos</span> <span class="pro-badge">PRO</span></span>
+            <span class="screen-desc" data-i18n="showcase.s4Desc">Distribuição por categoria e comparativos de gastos.</span>
+          </button>
+
+          <button type="button" class="screen-btn" data-src="screenshots/04-cartoes.png" data-caption="Gestão de cartões de crédito e faturas" data-caption-key="showcase.s5Cap">
+            <span class="screen-title"><span data-i18n="showcase.s5Title">Cartões</span> <span class="pro-badge">PRO</span></span>
+            <span class="screen-desc" data-i18n="showcase.s5Desc">Limite disponível, fechamento e valor da fatura atual.</span>
+          </button>
+
+          <button type="button" class="screen-btn" data-src="screenshots/05-cofres.png" data-caption="Cofres de economia e metas financeiras" data-caption-key="showcase.s6Cap">
+            <span class="screen-title"><span data-i18n="showcase.s6Title">Cofres</span></span>
+            <span class="screen-desc" data-i18n="showcase.s6Desc">Acompanhe o progresso de cada meta guardada.</span>
+          </button>
+
+          <button type="button" class="screen-btn" data-src="screenshots/06-registros.png" data-caption="Histórico completo de movimentações e filtros" data-caption-key="showcase.s7Cap">
+            <span class="screen-title"><span data-i18n="showcase.s7Title">Registros</span></span>
+            <span class="screen-desc" data-i18n="showcase.s7Desc">Histórico organizado por data com busca e filtros.</span>
+          </button>
+
+          <button type="button" class="screen-btn" data-src="screenshots/07-contas-a-pagar.png" data-caption="Contas a pagar e lembretes de vencimento" data-caption-key="showcase.s8Cap">
+            <span class="screen-title"><span data-i18n="showcase.s8Title">Contas a pagar</span></span>
+            <span class="screen-desc" data-i18n="showcase.s8Desc">Vencimentos próximos com lembretes nativos do Android.</span>
+          </button>
+        </div>
+
+        <div class="showcase-phone-wrap">
+          <div class="android-phone">
+            <div class="phone-screen">
+              <div class="phone-camera" aria-hidden="true"></div>
+              <img id="showcase-phone-img" src="screenshots/01-home.png" alt="Tela inicial do Prumo" />
+            </div>
+          </div>
+          <p id="showcase-caption" class="showcase-caption">Tela inicial com saldo, resumo do mês e últimas movimentações</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Planos -->
+  <section id="planos">
+    <div class="container">
+      <div class="section-head center">
+        <div class="eyebrow" data-i18n="plans.eyebrow">Prumo Pro</div>
+        <h2 data-i18n="plans.title">Simples também na hora de escolher</h2>
+        <p data-i18n="plans.subtitle">Comece de graça sem limite de tempo. Se quiser cartões, gráficos, PDF, limites por categoria e backup cifrado, escolha um plano Pro.</p>
+      </div>
+
+      <div class="plans-grid">
+        <div class="plan-card">
+          <div>
+            <div class="plan-name" data-i18n="plans.monthlyName">Mensal</div>
+            <div class="plan-price">R$ 8,90</div>
+            <div class="plan-period" data-i18n="plans.monthlyPeriod">por mês</div>
+          </div>
+          <ul class="plan-features">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              <span data-i18n="plans.monthlyF1">Todos os recursos Pro liberados</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              <span data-i18n="plans.monthlyF2">Cancele quando quiser no Google Play</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="plan-card featured">
+          <span class="plan-pill" data-i18n="plans.popular">Mais popular</span>
+          <div>
+            <div class="plan-name" data-i18n="plans.annualName">Anual</div>
+            <div class="plan-price">R$ 59,90</div>
+            <div class="plan-period" data-i18n="plans.annualPeriod">por ano (equivale a R$ 4,99/mês)</div>
+            <div class="plan-perk" data-i18n="plans.annualPerk">Economize ~44% no ano</div>
+          </div>
+          <ul class="plan-features">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              <span data-i18n="plans.annualF1">Cartões, gráficos, insights e relatórios em PDF</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              <span data-i18n="plans.annualF2">Backup criptografado no Google Drive</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              <span data-i18n="plans.annualF3">Limites por categoria e transferências</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="plan-card">
+          <div>
+            <div class="plan-name" data-i18n="plans.lifeName">Vitalício</div>
+            <div class="plan-price">R$ 129,90</div>
+            <div class="plan-period" data-i18n="plans.lifePeriod">pagamento único</div>
+            <div class="plan-perk" data-i18n="plans.lifePerk">Sem mensalidade para sempre</div>
+          </div>
+          <ul class="plan-features">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              <span data-i18n="plans.lifeF1">Pague uma vez, use para sempre</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              <span data-i18n="plans.lifeF2">Todas as atualizações do Prumo Pro</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <p class="play-note">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M3.61 1.814L13.793 12 3.61 22.186a1.75 1.75 0 0 1-.61-1.33V3.144c0-.517.224-.994.61-1.33zm11.244 11.246l2.63 2.63-11.09 6.322 8.46-8.952zm3.78-1.918l2.74 1.56c.83.473.83 1.663 0 2.136l-2.74 1.56-2.88-2.88 2.88-2.376zm-4.9-2.202L5.394 1.988l11.09 6.322-2.75 2.63z"/>
+        </svg>
+        <span data-i18n="plans.playNote">Assinatura e compra única processadas com segurança pelo Google Play.</span>
+      </p>
+    </div>
+  </section>
+
+  <!-- Perguntas Frequentes -->
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow" data-i18n="faq.eyebrow">Dúvidas rápidas</div>
+        <h2 data-i18n="faq.title">Perguntas frequentes</h2>
+      </div>
+
+      <div class="faq-grid">
+        <details class="faq-item">
+          <summary data-i18n="faq.q1">O Prumo funciona 100% sem internet?</summary>
+          <p data-i18n="faq.a1">Sim. O app é totalmente offline-first: você registra gastos, contas e cofres mesmo sem Wi-Fi ou 4G, com tudo salvo no banco local do seu Android.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary data-i18n="faq.q2">Preciso criar conta ou conectar meu banco?</summary>
+          <p data-i18n="faq.a2">Não. Você não precisa de e-mail, senha, CPF nem vínculo bancário. É só baixar, abrir e usar — sem anúncios e sem rastreadores.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary data-i18n="faq.q3">Onde meus dados ficam salvos? Eu posso escolher?</summary>
+          <p data-i18n="faq.a3">Sim, você decide onde salvar. Por padrão tudo fica apenas no seu aparelho, sem servidor próprio. Se quiser backup, pode exportar um arquivo para a pasta/serviço que preferir ou usar o backup criptografado opcional direto no seu Google Drive (Pro).</p>
+        </details>
+
+        <details class="faq-item">
+          <summary data-i18n="faq.q4">O que está incluído no plano gratuito?</summary>
+          <p data-i18n="faq.a4">Lançamento rápido de gastos e receitas, categorias, contas a pagar com notificações no Android, cofres de economia e tema Material You.</p>
+        </details>
+      </div>
+
+      <div class="bottom-cta">
+        <div>
+          <h3 data-i18n="bottomCta.title">Pronto para colocar suas finanças no prumo?</h3>
+          <p data-i18n="bottomCta.desc">Instale grátis no Android em segundos — sem criar conta e sem anúncios.</p>
+        </div>
+        <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.marley.prumo" target="_blank" rel="noopener noreferrer">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M3.61 1.814L13.793 12 3.61 22.186a1.75 1.75 0 0 1-.61-1.33V3.144c0-.517.224-.994.61-1.33zm11.244 11.246l2.63 2.63-11.09 6.322 8.46-8.952zm3.78-1.918l2.74 1.56c.83.473.83 1.663 0 2.136l-2.74 1.56-2.88-2.88 2.88-2.376zm-4.9-2.202L5.394 1.988l11.09 6.322-2.75 2.63z"/>
+          </svg>
+          <span data-i18n="bottomCta.btn">Baixar na Google Play</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Redes Sociais & Notícias -->
+  <section id="comunidade" class="community-section">
+    <div class="container">
+      <div class="community-card">
+        <div>
+          <div class="eyebrow" data-i18n="community.eyebrow">Notícias e atualizações</div>
+          <h2 data-i18n="community.title">Acompanhe as novidades do Prumo nas redes sociais</h2>
+          <p data-i18n="community.desc">
+            Fique por dentro de novos recursos, atualizações no Android, dicas rápidas de organização financeira e prévias do que vem por aí.
+          </p>
+        </div>
+
+        <div class="social-actions">
+          <!-- Atualize o @ do Instagram abaixo quando definir o usuário final -->
+          <a class="social-tile" href="https://instagram.com/prumoapp" target="_blank" rel="noopener noreferrer">
+            <div class="social-tile-left">
+              <div class="social-icon-wrap" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                </svg>
+              </div>
+              <div>
+                <span class="social-tile-title">Instagram</span>
+                <span class="social-tile-sub" data-i18n="community.igSub">Novidades do Prumo, dicas e prévias de novas telas</span>
+              </div>
+            </div>
+            <svg class="social-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M7 17L17 7M7 7h10v10"/>
+            </svg>
+          </a>
+
+          <a class="social-tile" href="https://github.com/MarleyS439" target="_blank" rel="noopener noreferrer">
+            <div class="social-tile-left">
+              <div class="social-icon-wrap" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
+                </svg>
+              </div>
+              <div>
+                <span class="social-tile-title">GitHub · Marley</span>
+                <span class="social-tile-sub" data-i18n="community.ghSub">Siga o desenvolvedor (@MarleyS439)</span>
+              </div>
+            </div>
+            <svg class="social-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M7 17L17 7M7 7h10v10"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div><span data-i18n="footer.copyPrefix">© 2026 </span><strong>Marley</strong><span data-i18n="footer.copySuffix">. Todos os direitos reservados. · Licença proprietária.</span></div>
+      <div class="footer-links">
+        <a href="guia.html" data-i18n="nav.guide">Guia</a>
+        <a href="privacidade.html" data-i18n="nav.legalPrivacy">Privacidade</a>
+        <a href="termos.html" data-i18n="nav.terms">Termos</a>
+        <a class="dev-link" href="https://github.com/MarleyS439" target="_blank" rel="noopener noreferrer">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
+          </svg>
+          <span data-i18n="footer.devLabel">Desenvolvido por Marley</span>
+          <span class="mono">@MarleyS439</span>
+        </a>
+        <a class="dev-link" href="https://instagram.com/prumoapp" target="_blank" rel="noopener noreferrer" aria-label="Instagram do Prumo">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+          </svg>
+          <span>Instagram</span>
+        </a>
+        <span class="mono">Prumo v1.0.0 · Android</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/i18n.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
