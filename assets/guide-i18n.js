@@ -12,7 +12,7 @@
         chip2: "2. Lançamentos",
         chip3: "3. Registros",
         chip4: "4. Contas a pagar",
-        chip5: "5. Cofres",
+        chip5: "5. Cofres (Pro)",
         chip6: "6. Cartões (Pro)",
         chip7: "7. Análise & PDF (Pro)",
         chip8: "8. Privacidade & Backup",
@@ -48,7 +48,7 @@
 
         s5Num: "05",
         s5Title: "Cofres de economia (metas)",
-        s5Desc: "Os Cofres ajudam você a separar dinheiro para objetivos específicos (como Reserva de emergência ou Viagem):",
+        s5Desc: "No Prumo Pro, os Cofres ajudam você a separar dinheiro para objetivos específicos (como Reserva de emergência ou Viagem):",
         s5L1: "Defina um valor de meta e acompanhe a barra de progresso percentual.",
         s5L2: "Use Guardar para somar novos valores ao cofre ou Resgatar quando precisar retirar.",
 
@@ -87,7 +87,7 @@
         chip2: "2. Entries",
         chip3: "3. Records",
         chip4: "4. Bills to pay",
-        chip5: "5. Vaults",
+        chip5: "5. Vaults (Pro)",
         chip6: "6. Cards (Pro)",
         chip7: "7. Insights & PDF (Pro)",
         chip8: "8. Privacy & Backup",
@@ -123,7 +123,7 @@
 
         s5Num: "05",
         s5Title: "Savings vaults (goals)",
-        s5Desc: "Vaults help you set money aside for dedicated goals such as an Emergency Fund or Travel:",
+        s5Desc: "In Prumo Pro, Vaults help you set money aside for dedicated goals such as an Emergency Fund or Travel:",
         s5L1: "Set a target amount and track your percentage progress bar.",
         s5L2: "Use Deposit to add funds toward your goal or Withdraw whenever you need them.",
 
@@ -162,7 +162,7 @@
         chip2: "2. Registros nuevos",
         chip3: "3. Historial",
         chip4: "4. Cuentas por pagar",
-        chip5: "5. Bóvedas",
+        chip5: "5. Bóvedas (Pro)",
         chip6: "6. Tarjetas (Pro)",
         chip7: "7. Análisis y PDF (Pro)",
         chip8: "8. Privacidad y respaldo",
@@ -198,7 +198,7 @@
 
         s5Num: "05",
         s5Title: "Bóvedas de ahorro (metas)",
-        s5Desc: "Las Bóvedas te ayudan a apartar dinero para objetivos concretos como Fondo de emergencia o Viajes:",
+        s5Desc: "En Prumo Pro, las Bóvedas te ayudan a apartar dinero para objetivos concretos como Fondo de emergencia o Viajes:",
         s5L1: "Define un monto objetivo y sigue el progreso porcentual.",
         s5L2: "Usa Guardar para sumar fondos o Retirar cuando los necesites.",
 

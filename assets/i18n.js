@@ -125,7 +125,7 @@
         s5Cap: "Gestão de cartões de crédito e faturas (Pro)",
         s6Title: "Cofres",
         s6Desc: "Acompanhe o progresso de cada meta guardada.",
-        s6Cap: "Cofres de economia e metas financeiras",
+        s6Cap: "Cofres de economia e metas financeiras (Pro)",
         s7Title: "Registros",
         s7Desc: "Histórico organizado por data com busca e filtros.",
         s7Cap: "Histórico completo de movimentações e filtros",
@@ -136,7 +136,7 @@
       plans: {
         eyebrow: "Prumo Pro",
         title: "Simples também na hora de escolher",
-        subtitle: "Comece de graça sem limite de tempo. Se quiser cartões, gráficos, PDF, limites por categoria e backup cifrado, escolha um plano Pro.",
+        subtitle: "Comece de graça sem limite de tempo. Se quiser cofres, cartões, gráficos, PDF, limites por categoria e backup cifrado, escolha um plano Pro.",
         popular: "Mais popular",
         monthlyName: "Mensal",
         monthlyPeriod: "por mês",
@@ -145,7 +145,7 @@
         annualName: "Anual",
         annualPeriod: "por ano (equivale a R$ 4,99/mês)",
         annualPerk: "Economize ~44% no ano",
-        annualF1: "Cartões, gráficos, insights e relatórios em PDF",
+        annualF1: "Cofres, cartões, gráficos, insights e PDF",
         annualF2: "Backup criptografado no Google Drive",
         annualF3: "Limites por categoria e transferências",
         lifeName: "Vitalício",
@@ -165,7 +165,7 @@
         q3: "Onde meus dados ficam salvos? Eu posso escolher?",
         a3: "Sim, você decide onde salvar. Por padrão tudo fica apenas no seu aparelho, sem servidor próprio. Se quiser backup, pode exportar um arquivo para a pasta/serviço que preferir ou usar o backup criptografado opcional direto no seu Google Drive (Pro).",
         q4: "O que está incluído no plano gratuito?",
-        a4: "Lançamento rápido de gastos e receitas, categorias, contas a pagar com notificações no Android, cofres de economia e tema Material You."
+        a4: "Lançamento rápido de gastos e receitas, categorias, resumo do mês, contas a pagar com notificações no Android e tema Material You."
       },
       bottomCta: {
         title: "Pronto para colocar suas finanças no prumo?",
@@ -309,7 +309,7 @@
         s5Cap: "Credit card limits and billing management (Pro)",
         s6Title: "Vaults",
         s6Desc: "Track progress toward every savings goal.",
-        s6Cap: "Savings vaults and financial goals",
+        s6Cap: "Savings vaults and financial goals (Pro)",
         s7Title: "Records",
         s7Desc: "Full transaction history organized by date with search and filters.",
         s7Cap: "Full transaction history and filters",
@@ -320,7 +320,7 @@
       plans: {
         eyebrow: "Prumo Pro",
         title: "Simple pricing, just like the app",
-        subtitle: "Start free with no time limit. If you want credit cards, charts, PDF reports, category budgets, and encrypted backup, pick a Pro plan.",
+        subtitle: "Start free with no time limit. If you want savings vaults, credit cards, charts, PDF reports, category budgets, and encrypted backup, pick a Pro plan.",
         popular: "Most popular",
         monthlyName: "Monthly",
         monthlyPeriod: "per month",
@@ -329,7 +329,7 @@
         annualName: "Annual",
         annualPeriod: "per year (R$ 4.99/mo equivalent)",
         annualPerk: "Save ~44% yearly",
-        annualF1: "Credit cards, charts, insights & PDF reports",
+        annualF1: "Vaults, credit cards, charts, insights & PDF",
         annualF2: "Encrypted Google Drive backup",
         annualF3: "Category limits & account transfers",
         lifeName: "Lifetime",
@@ -349,7 +349,7 @@
         q3: "Where is my data saved? Can I choose?",
         a3: "Yes, you choose where to store your data. By default everything stays strictly on your phone, with no backend servers of ours. For backups, you can export a file to any folder/service you prefer or enable optional encrypted backup straight to your own Google Drive (Pro).",
         q4: "What is included in the free plan?",
-        a4: "Fast expense and income logging, categories, bills to pay with local notifications, savings vaults, and Material You theming."
+        a4: "Fast expense and income logging, categories, monthly summary, bills to pay with local notifications, and Material You theming."
       },
       bottomCta: {
         title: "Ready to align your finances?",
@@ -493,7 +493,7 @@
         s5Cap: "Gestión de tarjetas de crédito y facturas (Pro)",
         s6Title: "Bóvedas",
         s6Desc: "Sigue el progreso de cada meta de ahorro.",
-        s6Cap: "Bóvedas de ahorro y metas financieras",
+        s6Cap: "Bóvedas de ahorro y metas financieras (Pro)",
         s7Title: "Registros",
         s7Desc: "Historial completo ordenado por fecha con búsqueda y filtros.",
         s7Cap: "Historial completo de movimientos y filtros",
@@ -504,7 +504,7 @@
       plans: {
         eyebrow: "Prumo Pro",
         title: "Simple también al elegir tu plan",
-        subtitle: "Empieza gratis sin límite de tiempo. Si quieres tarjetas, gráficos, PDF, límites por categoría y respaldo cifrado, elige un plan Pro.",
+        subtitle: "Empieza gratis sin límite de tiempo. Si quieres bóvedas, tarjetas, gráficos, PDF, límites por categoría y respaldo cifrado, elige un plan Pro.",
         popular: "Más popular",
         monthlyName: "Mensual",
         monthlyPeriod: "por mes",
@@ -513,7 +513,7 @@
         annualName: "Anual",
         annualPeriod: "por año (equivale a R$ 4,99/mes)",
         annualPerk: "Ahorra ~44% al año",
-        annualF1: "Tarjetas, gráficos, insights e informes en PDF",
+        annualF1: "Bóvedas, tarjetas, gráficos, insights y PDF",
         annualF2: "Respaldo cifrado en Google Drive",
         annualF3: "Límites por categoría y transferencias",
         lifeName: "Vitalicio",
@@ -533,7 +533,7 @@
         q3: "¿Dónde se guardan mis datos? ¿Puedo elegir?",
         a3: "Sí, tú eliges dónde guardar tus datos. Por defecto todo permanece únicamente en tu teléfono, sin servidores propios. Para respaldos, puedes exportar el archivo a la carpeta o servicio que prefieras o activar el respaldo cifrado opcional en tu propio Google Drive (Pro).",
         q4: "¿Qué incluye el plan gratuito?",
-        a4: "Registro rápido de gastos e ingresos, categorías, cuentas por pagar con notificaciones en Android, bóvedas de ahorro y tema Material You."
+        a4: "Registro rápido de gastos e ingresos, categorías, resumen del mes, cuentas por pagar con notificaciones en Android y tema Material You."
       },
       bottomCta: {
         title: "¿Listo para ordenar tus finanzas?",
