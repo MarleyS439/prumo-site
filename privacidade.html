@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Prumo — Política de Privacidade</title>
-  <meta name="description" content="Política de Privacidade do aplicativo Prumo para Android: arquitetura offline-first, sem servidores próprios, sem anúncios, sem rastreadores e em conformidade com a LGPD." />
+  <meta name="description" content="Política de Privacidade do aplicativo Prumo para Android: arquitetura offline-first, sem servidores próprios, sem anúncios e sem rastreadores; permissões, captura experimental por notificação e backup criptografado." />
   <meta name="robots" content="index, follow, max-image-preview:large" />
   <link rel="canonical" href="https://marleys439.github.io/prumo-site/privacidade.html" />
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
@@ -25,7 +25,7 @@
   <meta name="theme-color" content="#111311" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Roboto+Mono:wght@500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&amp;family=Roboto+Mono:wght@500;600;700&amp;family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="assets/styles.css" />
   <script type="application/ld+json">
   {
@@ -86,24 +86,24 @@
   <main class="legal">
     <a class="back" href="index.html">← Voltar para a página inicial</a>
     <h1>Política de Privacidade</h1>
-    <p class="updated">Última atualização: 29 de novembro de 2026 · Aplicável ao app Prumo (com.marley.prumo)</p>
+    <p class="updated">Última atualização: 23 de dezembro de 2026 · Aplicável ao app Prumo (com.marley.prumo)</p>
 
     <div class="legal-highlights">
       <div class="legal-card">
         <strong>0 servidores próprios</strong>
-        <span>Seus lançamentos, saldos, cartões e cofres ficam gravados exclusivamente no seu dispositivo.</span>
+        <span>Seus lançamentos, saldos, cartões, cofres e a captura experimental por notificação são processados no seu dispositivo.</span>
       </div>
       <div class="legal-card">
         <strong>0 anúncios e 0 rastreadores</strong>
-        <span>Não integramos SDKs de publicidade, telemetria comportamental ou análise de perfil.</span>
+        <span>Não integramos SDKs de publicidade, telemetria comportamental, analytics nem análise de perfil.</span>
       </div>
       <div class="legal-card">
         <strong>Sem vínculo bancário</strong>
-        <span>Não solicitamos senhas de banco, CPF, tokens financeiros ou criação de conta obrigatória.</span>
+        <span>Não solicitamos senhas de banco, CPF, tokens financeiros nem criação de conta obrigatória.</span>
       </div>
       <div class="legal-card">
         <strong>Controle total pelo usuário</strong>
-        <span>Você escolhe se quer apenas uso local, exportação manual ou backup cifrado no seu Google Drive.</span>
+        <span>Uso local por padrão; backup criptografado com senha e Google Drive são opcionais e fazem parte do Prumo Pro.</span>
       </div>
     </div>
 
@@ -115,50 +115,57 @@
     <h2>2. Quais dados são tratados e onde ficam salvos</h2>
     <h3>2.1 Dados armazenados localmente no seu aparelho</h3>
     <ul>
-      <li><strong>Registros financeiros inseridos por você:</strong> contas/carteiras, categorias, gastos, receitas, transferências, contas a pagar, lembretes, cofres de economia, cartões de crédito e observações. Todos permanecem <strong>somente no banco de dados local</strong> (SQLite/Room) do seu dispositivo Android.</li>
-      <li><strong>Preferências do aplicativo:</strong> idioma, tema claro/escuro, nome de perfil, avatar, horários de lembretes e configurações de PIN/biometria são armazenados localmente no dispositivo.</li>
+      <li><strong>Registros financeiros inseridos por você:</strong> contas e carteiras, categorias, gastos, receitas, transferências, contas a pagar, lembretes, cofres de economia e metas, cartões de crédito, parcelamentos e observações. Todos permanecem <strong>somente no banco de dados local</strong> (SQLite/Room) do seu dispositivo Android.</li>
+      <li><strong>Preferências do aplicativo:</strong> idioma, moeda selecionada, tema, nome de perfil, avatar, horários de lembretes, configurações de backup automático e preferências de PIN/biometria/bloqueio de capturas são armazenados localmente no dispositivo.</li>
+      <li><strong>Dados de segurança do PIN:</strong> o PIN não é salvo em texto puro. Novos PINs usam hash derivado por PBKDF2-HMAC-SHA256 com salt aleatório; hashes legados SHA-256 são migrados para PBKDF2 no próximo desbloqueio bem-sucedido. Contadores de tentativas e bloqueio temporário também ficam locais.</li>
+      <li><strong>Captura experimental por notificação (opcional):</strong> somente se você ativar esse recurso e conceder o acesso especial às notificações do Android, o app lê notificações de bancos compatíveis (Nubank, Itaú, Inter, Bradesco, Banco do Brasil e C6 Bank). O processamento ocorre <strong>no próprio aparelho</strong>. O app armazena apenas campos estruturados extraídos (como pacote de origem, chave da notificação, data/hora, tipo de evento, valor, estabelecimento e impressão digital de deduplicação) e <strong>não persiste o texto cru da notificação</strong>. Nenhum lançamento é gravado sem a sua confirmação manual.</li>
     </ul>
 
     <h3>2.2 Dados que NÃO coletamos</h3>
     <ul>
-      <li>Não coletamos dados de uso, eventos de telemetria ou métricas comportamentais (*analytics*).</li>
+      <li>Não coletamos dados de uso, eventos de telemetria ou métricas comportamentais (<em>analytics</em>).</li>
       <li>Não exibimos anúncios e não utilizamos SDKs de redes publicitárias.</li>
-      <li>Não acessamos localização precisa, lista de contatos, SMS, chamadas nem credenciais bancárias.</li>
+      <li>Não acessamos localização precisa, lista de contatos, SMS, chamadas, microfone, câmera nem credenciais bancárias.</li>
       <li>Não vendemos, alugamos ou compartilhamos dados de usuários com terceiros.</li>
+      <li>Não mantemos servidores próprios nem enviamos seus lançamentos para um backend do Desenvolvedor.</li>
     </ul>
 
-    <h2>3. Backup local e no Google Drive (opcional)</h2>
-    <p>Por padrão, nenhum dado sai do seu celular. Caso você escolha utilizar os recursos de backup:</p>
+    <h2>3. Permissões do Android e suas finalidades</h2>
     <ul>
-      <li><strong>Exportação / backup local:</strong> você seleciona manualmente a pasta ou aplicativo de destino no Android para salvar seu arquivo de backup ou relatório (PDF, CSV ou texto).</li>
-      <li><strong>Backup no Google Drive (Prumo Pro):</strong> mediante sua autorização explícita via conta Google, o app envia o arquivo de backup diretamente do seu aparelho para o <strong>seu próprio Google Drive</strong>, acessando apenas os arquivos criados pelo próprio aplicativo.</li>
-      <li><strong>Criptografia por senha:</strong> o backup pode ser protegido com criptografia baseada em uma senha definida por você. O Desenvolvedor não tem acesso ao seu Drive nem à sua senha de backup. O serviço do Google Drive é regido pela <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Política de Privacidade do Google</a>.</li>
+      <li><strong>Internet (<code>INTERNET</code>):</strong> usada apenas para o Google Play Billing (compra e validação dos planos Pro) e, se você ativar, para o backup/restauração no seu Google Drive. O uso diário do app e a captura por notificação funcionam offline.</li>
+      <li><strong>Notificações (<code>POST_NOTIFICATIONS</code>):</strong> usadas para lembretes locais configurados por você (contas a pagar, fechamento/vencimento de fatura, lembrete diário de gastos, lembrete de cofre e progresso/conclusão de backups automáticos).</li>
+      <li><strong>Reinício do aparelho (<code>RECEIVE_BOOT_COMPLETED</code>):</strong> usada apenas para reagendar os alarmes e lembretes locais após o aparelho ser reiniciado ou o app ser atualizado.</li>
+      <li><strong>Acesso a notificações (permissão especial de serviço de leitura de notificações):</strong> opcional, concedida por você nas configurações do Android para a captura experimental. Pode ser revogada a qualquer momento, quando o app deixa de ler novas notificações. Não é usada para nenhuma outra finalidade.</li>
+      <li><strong>Biometria:</strong> usada localmente pelo sistema Android (<em>BiometricPrompt</em>) caso você ative o desbloqueio biométrico opcional. O Prumo não acessa nem armazena seus dados biométricos brutos.</li>
+      <li><strong>Seletor de arquivos/documentos do Android (SAF):</strong> utilizado exclusivamente quando você solicita exportar relatórios (PDF/CSV/texto), exportar/restaurar um backup ou escolher destinos. O app não solicita permissão ampla de armazenamento externo.</li>
     </ul>
 
-    <h2>4. Compras, assinaturas e Google Play Billing</h2>
+    <h2>4. Backup local, backup automático e Google Drive (opcional)</h2>
+    <p>Por padrão, nenhum dado sai do seu celular. Os recursos de backup fazem parte do <strong>Prumo Pro</strong> e só são executados por ação ou configuração sua:</p>
+    <ul>
+      <li><strong>Backup criptografado local (Pro):</strong> ao usar <em>Fazer Backup Agora</em>, você define uma senha e o app gera um arquivo compactado em GZip e cifrado com <strong>AES-256-GCM</strong>, com chave derivada da senha por <strong>PBKDF2-HMAC-SHA256</strong> (120.000 iterações, salt aleatório de 16 bytes e IV de 12 bytes). O arquivo é salvo no destino que você escolher pelo seletor do Android. A senha não é armazenada pelo app e não é possível recuperá-la.</li>
+      <li><strong>Backup automático local (Pro):</strong> nas opções Diário ou Semanal, o app grava cópias compactadas em GZip na pasta privada do aplicativo (<code>files/backups</code>), mantendo no máximo os 5 arquivos mais recentes. Essas cópias automáticas <strong>não saem do aparelho</strong> e não usam a senha do backup manual. Desativar o backup automático é sempre permitido, inclusive no plano gratuito.</li>
+      <li><strong>Backup no Google Drive (Pro):</strong> mediante sua autorização explícita via conta Google, o app envia o backup criptografado por senha diretamente do seu aparelho para a pasta privada do próprio aplicativo no <strong>seu Google Drive</strong> (<code>appDataFolder</code>), usando os escopos OAuth <code>drive.appdata</code> e <code>drive.file</code> e o e-mail da conta Google apenas para identificar a conta conectada. O app só acessa os arquivos de backup criados por ele. Você pode trocar de conta, desconectar ou excluir backups no app; o Desenvolvedor não tem acesso ao seu Drive nem à sua senha de backup. O serviço do Google Drive é regido pela <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Política de Privacidade do Google</a>.</li>
+    </ul>
+
+    <h2>5. Compras, assinaturas e Google Play Billing</h2>
     <p>A aquisição dos planos do <strong>Prumo Pro</strong> (Mensal, Anual ou Vitalício) é processada integralmente pelo <strong>Google Play Billing</strong>. O Prumo não coleta, não processa e não armazena números de cartão de crédito, dados de faturamento ou documentos fiscais — essas informações são tratadas exclusivamente pelo Google conforme os termos da Google Play.</p>
 
-    <h2>5. Verificação de integridade da instalação</h2>
-    <p>Para proteger o aplicativo contra adulterações ou cópias não autorizadas, o app pode verificar a integridade e a assinatura da instalação junto aos serviços do Google Play, sem coletar ou armazenar dados pessoais financeiros nesse processo.</p>
-
-    <h2>6. Permissões do Android e suas finalidades</h2>
-    <ul>
-      <li><strong>Notificações:</strong> usadas apenas para lembretes locais configurados por você (contas a pagar, fechamento de fatura, lembrete diário ou de cofre).</li>
-      <li><strong>Biometria:</strong> usada localmente pelo sistema Android caso você ative o desbloqueio biométrico opcional do app; o Prumo não tem acesso aos seus dados biométricos brutos.</li>
-      <li><strong>Acesso a arquivos / seletor de documentos:</strong> utilizado exclusivamente quando você solicita exportar relatórios (PDF/CSV/texto) ou exportar/restaurar um arquivo de backup.</li>
-      <li><strong>Internet (opcional):</strong> utilizada apenas para validação de compras no Google Play Billing e, se ativado por você, sincronização com o seu Google Drive. O uso central do app funciona 100% offline.</li>
-    </ul>
+    <h2>6. Verificação de integridade da instalação</h2>
+    <p>Para proteger o aplicativo contra adulterações ou cópias não autorizadas, o app verifica localmente o nome do pacote, a assinatura da instalação e a origem do instalador, bloqueando execuções que não correspondam à distribuição oficial. Essa verificação é feita no aparelho e não envia dados financeiros nem pessoais ao Desenvolvedor.</p>
 
     <h2>7. Segurança no dispositivo</h2>
-    <p>O Prumo oferece recursos adicionais de proteção local — <strong>PIN</strong>, <strong>Biometria</strong> e <strong>Bloqueio de captura de tela</strong> (que impede prints e gravações de tela dentro do app). Você também é responsável por manter o aparelho protegido e guardar com segurança a senha definida para backups criptografados.</p>
+    <p>O Prumo oferece recursos adicionais de proteção local — <strong>PIN</strong>, <strong>Biometria</strong>, <strong>Bloqueio de captura de tela</strong> (que impede prints e gravações de tela dentro do app) e <strong>modo discreto</strong> (oculta valores na interface). O app também define <code>allowBackup=false</code> nas regras do Android para evitar cópias automáticas do sistema. Você é responsável por manter o aparelho protegido e guardar com segurança seu PIN e a senha definida para backups criptografados.</p>
 
     <h2>8. Retenção, portabilidade e exclusão de dados (LGPD)</h2>
-    <p>Como não mantemos cópia dos seus dados financeiros em servidores externos, você exerce controle direto e imediato sobre eles:</p>
+    <p>Como não mantemos cópia dos seus dados financeiros em servidores próprios, você exerce controle direto e imediato sobre eles:</p>
     <ul>
-      <li><strong>Portabilidade:</strong> exporte seu histórico a qualquer momento em backup, CSV, PDF ou texto.</li>
-      <li><strong>Exclusão total no aparelho:</strong> utilize a opção <strong>Zerar dados</strong> dentro de <em>Ajustes → Zona de Perigo (Avançado)</em> ou desinstale o aplicativo.</li>
-      <li><strong>Exclusão na nuvem:</strong> caso tenha salvo backups no seu Google Drive ou em pastas locais, você pode apagá-los diretamente pelo Google Drive ou gerenciador de arquivos.</li>
+      <li><strong>Portabilidade:</strong> exporte seu histórico em CSV ou texto (gratuito) e, no Pro, em relatório PDF ou backup criptografado a qualquer momento.</li>
+      <li><strong>Exclusão total no aparelho:</strong> utilize a opção <strong>Zerar dados</strong> dentro de <em>Ajustes → Zona de Perigo (Avançado)</em> ou desinstale o aplicativo. Isso remove também a fila de capturas e os backups automáticos locais.</li>
+      <li><strong>Exclusão na nuvem:</strong> caso tenha salvo backups no seu Google Drive, apague-os pelo próprio app ou diretamente no Google Drive.</li>
+      <li><strong>Compras:</strong> registros de assinatura/compra ficam sob responsabilidade do Google Play e podem ser gerenciados na sua conta Google.</li>
     </ul>
+    <p>Bases legais aplicáveis (LGPD): execução do serviço e funcionalidades solicitadas; consentimento para permissões opcionais (notificações, acesso a notificações e Google Drive); e cumprimento de obrigações legais quando aplicável.</p>
 
     <h2>9. Público-alvo e menores de idade</h2>
     <p>O Prumo não é direcionado a menores de 13 anos e não coleta intencionalmente informações pessoais de crianças.</p>

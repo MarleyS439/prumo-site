@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Prumo — App de finanças pessoais para Android (Offline, grátis e sem anúncios)</title>
-  <meta name="description" content="Prumo: aplicativo Android de controle financeiro pessoal simples, leve e 100% offline. Controle gastos, contas a pagar, cofres e cartões de crédito sem cadastro e sem anúncios." />
+  <title>Prumo — App de finanças pessoais para Android (Offline-first, Material You)</title>
+  <meta name="description" content="Prumo: aplicativo Android de controle financeiro pessoal simples, leve e offline-first. Contas, gastos, contas a pagar, cofres, cartões de crédito e backup criptografado, sem cadastro e sem anúncios." />
   <meta name="robots" content="index, follow, max-image-preview:large" />
   <link rel="canonical" href="https://marleys439.github.io/prumo-site/" />
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
@@ -30,7 +30,7 @@
   <meta name="theme-color" content="#111311" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Roboto+Mono:wght@500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&amp;family=Roboto+Mono:wght@500;600;700&amp;family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="assets/styles.css" />
   <script type="application/ld+json">
   {
@@ -53,13 +53,14 @@
         "inLanguage": ["pt-BR", "en", "es"],
         "softwareVersion": "1.0.0",
         "datePublished": "2026-11-28",
+        "dateModified": "2026-12-23",
         "screenshot": [
           "https://marleys439.github.io/prumo-site/screenshots/01-home.png",
           "https://marleys439.github.io/prumo-site/screenshots/12-novo-lancamento.png",
           "https://marleys439.github.io/prumo-site/screenshots/02-analise-resumo.png",
           "https://marleys439.github.io/prumo-site/screenshots/04-cartoes.png"
         ],
-        "featureList": "Controle de gastos e receitas offline, Contas a pagar com lembretes, Cofres de economia, Cartões de crédito, Gráficos e relatórios em PDF, Backup criptografado no Google Drive, Material You",
+        "featureList": "Controle de gastos e receitas offline, Múltiplas contas e 10 moedas, Contas a pagar com lembretes locais, Captura experimental por notificação, Cofres de economia, Cartões de crédito, Gráficos e relatórios em PDF, Limites por categoria, Transferências entre contas, Backup criptografado AES-256-GCM e Google Drive, Material You",
         "description": "App Android de finanças pessoais simples, leve e offline-first. Controle gastos, contas a pagar, cofres de economia e cartões de crédito sem anúncios e sem cadastro obrigatório.",
         "downloadUrl": "https://play.google.com/store/apps/details?id=com.marley.prumo",
         "offers": {
@@ -81,7 +82,7 @@
             "name": "O Prumo funciona 100% sem internet?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Sim. O Prumo é totalmente offline-first: todos os seus lançamentos, contas e cofres funcionam mesmo sem Wi-Fi ou dados móveis, salvos localmente no seu celular Android."
+              "text": "O uso diário funciona offline: você registra gastos, contas, cofres e cartões sem Wi-Fi ou 4G. Só o backup no Google Drive, a captura por notificação (opcional) e as compras pelo Google Play dependem de recursos do sistema ou internet."
             }
           },
           {
@@ -89,23 +90,39 @@
             "name": "Preciso criar conta ou conectar meu banco?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Não. O app não exige cadastro, e-mail, senha, CPF nem conexão com banco, além de ter zero anúncios e zero rastreadores."
+              "text": "Não. Você não precisa de e-mail, senha, CPF nem vínculo bancário. O Google Drive é opcional (Pro) e usa apenas a sua conta Google."
             }
           },
           {
             "@type": "Question",
-            "name": "Onde meus dados ficam salvos? Eu escolho?",
+            "name": "Onde meus dados ficam salvos? Eu posso escolher?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Sim, você escolhe onde guardar seus dados. Por padrão tudo fica apenas no banco local do seu aparelho, sem servidores próprios. Quando quiser, você pode exportar um backup para o local que preferir no celular ou ativar o backup criptografado opcional direto no seu próprio Google Drive (Pro)."
+              "text": "Por padrão, tudo fica no banco local do seu celular, sem servidor próprio. No Pro você pode exportar/restaurar backups criptografados por senha (AES-256-GCM) para o destino que escolher ou enviar cópias ao seu próprio Google Drive."
             }
           },
           {
             "@type": "Question",
-            "name": "O que o Prumo Pro desbloqueia?",
+            "name": "O que está incluído no plano gratuito?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "O Prumo Pro libera cofres de economia, cartões de crédito com fechamento automático de fatura, gráficos e insights do mês, relatórios em PDF, limites por categoria, transferências e backup criptografado no Google Drive."
+              "text": "Lançamentos ilimitados de gastos e receitas, múltiplas contas e carteiras, 10 moedas, categorias personalizadas com emojis, resumo do mês, busca e filtros em Registros, contas a pagar com lembretes locais, exportação em CSV e texto, captura por notificação experimental, PIN/biometria, bloqueio de capturas, modo discreto, Material You e 3 idiomas."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "O que o Prumo Pro inclui e quanto custa?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "O Pro libera cofres de economia, cartões de crédito, a aba Análise completa (resumo, insights e gráficos), relatórios em PDF, limites por categoria, transferências entre contas e backup criptografado local/automático e no Google Drive. Preços de referência em BRL: Mensal R$ 9,90; Anual R$ 69,90 (Economize 41%, equivale a R$ 5,83/mês); Vitalício R$ 229,90 em pagamento único. O preço final é exibido pelo Google Play na sua moeda."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "O que é a captura por notificação experimental?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "É um recurso opcional e experimental: com a permissão de acesso a notificações do Android, o Prumo lê apenas notificações de bancos compatíveis (Nubank, Itaú, Inter, Bradesco, Banco do Brasil e C6 Bank), processa tudo no aparelho, guarda só campos estruturados e nunca lança nada sem a sua confirmação."
             }
           }
         ]
@@ -187,7 +204,7 @@
 
       <p class="lead" data-i18n="hero.lead">
         Registre gastos em segundos no Android, evite atrasos com alertas de contas e veja quanto sobra no mês.
-        Tudo 100% offline, sem anúncios e sem pedir senha do seu banco.
+        Funciona 100% offline no dia a dia, sem anúncios e sem pedir senha do seu banco.
       </p>
 
       <div class="cta">
@@ -205,7 +222,7 @@
 
       <div class="spec-strip">
         <span class="spec-chip mono">Kotlin + Jetpack Compose</span>
-        <span class="spec-chip">PT-BR · EN · ES</span>
+        <span class="spec-chip" data-i18n="hero.specLang">PT-BR · EN · ES · 10 moedas</span>
         <span class="spec-chip" data-i18n="hero.specTheme">Tema claro e escuro</span>
         <span class="spec-chip version mono">v1.0.0</span>
       </div>
@@ -303,7 +320,7 @@
         <div class="proof-card">
           <div class="proof-metric" data-i18n="privacy.p1Metric">0</div>
           <h3 data-i18n="privacy.p1Title">Servidores próprios</h3>
-          <p data-i18n="privacy.p1Desc">Seus lançamentos ficam somente no banco local do seu celular.</p>
+          <p data-i18n="privacy.p1Desc">Seus lançamentos ficam no banco local do celular; a captura experimental por notificação também é processada no aparelho.</p>
         </div>
         <div class="proof-card">
           <div class="proof-metric" data-i18n="privacy.p2Metric">0</div>
@@ -318,7 +335,7 @@
         <div class="proof-card">
           <div class="proof-metric" data-i18n="privacy.p4Metric">100%</div>
           <h3 data-i18n="privacy.p4Title">Sob seu controle</h3>
-          <p data-i18n="privacy.p4Desc">Desbloqueio por biometria/PIN e backup cifrado opcional no seu Drive.</p>
+          <p data-i18n="privacy.p4Desc">PIN, biometria, bloqueio de capturas e backup criptografado AES-256-GCM opcional no seu Google Drive.</p>
         </div>
       </div>
     </div>
@@ -344,7 +361,7 @@
             <span class="free-badge" data-i18n="features.freeBadge">GRÁTIS</span>
           </div>
           <h3 data-i18n="features.c1Title">Gastos e receitas</h3>
-          <p data-i18n="features.c1Desc">Lançamento rápido com teclado numérico próprio, categorias com ícones e saldo atualizado em tempo real.</p>
+          <p data-i18n="features.c1Desc">Lançamentos ilimitados com teclado numérico próprio, categorias com emojis e saldo atualizado em tempo real.</p>
         </article>
 
         <article class="m3-card">
@@ -365,6 +382,62 @@
 
         <article class="m3-card">
           <div class="m3-card-top">
+            <div class="icon-box green">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="5" width="20" height="14" rx="3"/>
+                <path d="M2 10h20"/><path d="M6 15h4"/>
+              </svg>
+            </div>
+            <span class="free-badge" data-i18n="features.freeBadge">GRÁTIS</span>
+          </div>
+          <h3 data-i18n="features.c3Title">Contas, moedas e categorias</h3>
+          <p data-i18n="features.c3Desc">Cadastre múltiplas contas e carteiras, escolha entre 10 moedas e personalize categorias com emojis.</p>
+        </article>
+
+        <article class="m3-card">
+          <div class="m3-card-top">
+            <div class="icon-box green">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="7"/>
+                <path d="M21 21l-4.35-4.35"/><path d="M8 11h6"/>
+              </svg>
+            </div>
+            <span class="free-badge" data-i18n="features.freeBadge">GRÁTIS</span>
+          </div>
+          <h3 data-i18n="features.c4Title">Registros e exportação</h3>
+          <p data-i18n="features.c4Desc">Busque e filtre todo o histórico por período e tipo, e exporte relatórios em CSV ou texto quando quiser.</p>
+        </article>
+
+        <article class="m3-card">
+          <div class="m3-card-top">
+            <div class="icon-box">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9"/>
+                <path d="M10 21h4"/>
+              </svg>
+            </div>
+            <span class="free-badge" data-i18n="features.experimentalBadge">GRÁTIS · EXPERIMENTAL</span>
+          </div>
+          <h3 data-i18n="features.c5Title">Captura por notificação</h3>
+          <p data-i18n="features.c5Desc">Recurso opcional e experimental (Nubank, Itaú, Inter, Bradesco, Banco do Brasil e C6 Bank): processa notificações no aparelho e só salva após sua confirmação.</p>
+        </article>
+
+        <article class="m3-card">
+          <div class="m3-card-top">
+            <div class="icon-box">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6z"/>
+                <path d="M9 12l2 2 4-4"/>
+              </svg>
+            </div>
+            <span class="free-badge" data-i18n="features.freeBadge">GRÁTIS</span>
+          </div>
+          <h3 data-i18n="features.c6Title">Privacidade e segurança</h3>
+          <p data-i18n="features.c6Desc">Bloqueio por PIN ou biometria, bloqueio de capturas de tela e modo discreto para ocultar valores em público.</p>
+        </article>
+
+        <article class="m3-card">
+          <div class="m3-card-top">
             <div class="icon-box gold">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                 <path d="M19 5c-1.5 0-2.8 1.4-3 2-3.5-1.5-11-.3-11 5 0 1.8 0 3 2 4.5V20h4v-2h3v2h4v-4c1-.5 1.7-1 2-2h2v-4h-2c0-1-.5-1.5-1-2z"/>
@@ -373,8 +446,8 @@
             </div>
             <span class="pro-badge">PRO</span>
           </div>
-          <h3 data-i18n="features.c3Title">Cofres de economia</h3>
-          <p data-i18n="features.c3Desc">Crie metas financeiras, guarde aos poucos e visualize quanto falta para alcançar cada objetivo.</p>
+          <h3 data-i18n="features.c7Title">Cofres de economia</h3>
+          <p data-i18n="features.c7Desc">Crie metas financeiras, guarde aos poucos e visualize quanto falta para alcançar cada objetivo.</p>
         </article>
 
         <article class="m3-card">
@@ -387,8 +460,8 @@
             </div>
             <span class="pro-badge">PRO</span>
           </div>
-          <h3 data-i18n="features.c4Title">Cartões de crédito</h3>
-          <p data-i18n="features.c4Desc">Controle de limite, fechamento de fatura com alerta e lançamento automático em contas a pagar.</p>
+          <h3 data-i18n="features.c8Title">Cartões de crédito</h3>
+          <p data-i18n="features.c8Desc">Controle de limite, fechamento e vencimento da fatura, parcelamento de compras e alertas de fechamento.</p>
         </article>
 
         <article class="m3-card">
@@ -402,8 +475,22 @@
             </div>
             <span class="pro-badge">PRO</span>
           </div>
-          <h3 data-i18n="features.c5Title">Gráficos, insights e PDF</h3>
-          <p data-i18n="features.c5Desc">Entenda para onde o dinheiro vai com insights automáticos, comparativos mensais e relatórios em PDF.</p>
+          <h3 data-i18n="features.c9Title">Análise, gráficos e PDF</h3>
+          <p data-i18n="features.c9Desc">A aba Análise completa: resumo detalhado, Insights do Prumo, gráficos por período e relatórios em PDF.</p>
+        </article>
+
+        <article class="m3-card">
+          <div class="m3-card-top">
+            <div class="icon-box gold">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 7h16M4 12h10M4 17h7"/>
+                <path d="M17 14l3 3 3-3"/>
+              </svg>
+            </div>
+            <span class="pro-badge">PRO</span>
+          </div>
+          <h3 data-i18n="features.c10Title">Limites e transferências</h3>
+          <p data-i18n="features.c10Desc">Defina tetos mensais por categoria com avisos e mova dinheiro entre suas contas sem contar como gasto.</p>
         </article>
 
         <article class="m3-card">
@@ -416,8 +503,22 @@
             </div>
             <span class="pro-badge">PRO</span>
           </div>
-          <h3 data-i18n="features.c6Title">Backup criptografado</h3>
-          <p data-i18n="features.c6Desc">Exporte e sincronize seus dados com criptografia local na sua própria conta do Google Drive.</p>
+          <h3 data-i18n="features.c11Title">Backup criptografado e Drive</h3>
+          <p data-i18n="features.c11Desc">Backup local protegido por senha (AES-256-GCM), cópias automáticas diárias ou semanais e envio/restauração na sua conta Google Drive.</p>
+        </article>
+
+        <article class="m3-card">
+          <div class="m3-card-top">
+            <div class="icon-box green">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="9"/>
+                <path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/>
+              </svg>
+            </div>
+            <span class="free-badge" data-i18n="features.freeBadge">GRÁTIS</span>
+          </div>
+          <h3 data-i18n="features.c12Title">Material You e 3 idiomas</h3>
+          <p data-i18n="features.c12Desc">Tema Sistema (Material You), claro ou escuro, além de interface em português, inglês e espanhol.</p>
         </article>
       </div>
     </div>
@@ -582,7 +683,7 @@
         <div class="plan-card">
           <div>
             <div class="plan-name" data-i18n="plans.monthlyName">Mensal</div>
-            <div class="plan-price">R$ 8,90</div>
+            <div class="plan-price">R$ 9,90</div>
             <div class="plan-period" data-i18n="plans.monthlyPeriod">por mês</div>
           </div>
           <ul class="plan-features">
@@ -601,9 +702,9 @@
           <span class="plan-pill" data-i18n="plans.popular">Mais popular</span>
           <div>
             <div class="plan-name" data-i18n="plans.annualName">Anual</div>
-            <div class="plan-price">R$ 59,90</div>
-            <div class="plan-period" data-i18n="plans.annualPeriod">por ano (equivale a R$ 4,99/mês)</div>
-            <div class="plan-perk" data-i18n="plans.annualPerk">Economize ~44% no ano</div>
+            <div class="plan-price">R$ 69,90</div>
+            <div class="plan-period" data-i18n="plans.annualPeriod">por ano (equivale a R$ 5,83/mês)</div>
+            <div class="plan-perk" data-i18n="plans.annualPerk">Economize 41% no ano</div>
           </div>
           <ul class="plan-features">
             <li>
@@ -624,7 +725,7 @@
         <div class="plan-card">
           <div>
             <div class="plan-name" data-i18n="plans.lifeName">Vitalício</div>
-            <div class="plan-price">R$ 129,90</div>
+            <div class="plan-price">R$ 229,90</div>
             <div class="plan-period" data-i18n="plans.lifePeriod">pagamento único</div>
             <div class="plan-perk" data-i18n="plans.lifePerk">Sem mensalidade para sempre</div>
           </div>
@@ -660,23 +761,33 @@
 
       <div class="faq-grid">
         <details class="faq-item">
-          <summary data-i18n="faq.q1">O Prumo funciona 100% sem internet?</summary>
-          <p data-i18n="faq.a1">Sim. O app é totalmente offline-first: você registra gastos, contas e cofres mesmo sem Wi-Fi ou 4G, com tudo salvo no banco local do seu Android.</p>
+          <summary data-i18n="faq.q1">O Prumo funciona sem internet?</summary>
+          <p data-i18n="faq.a1">O uso diário funciona offline: você registra gastos, contas, cofres e cartões sem Wi-Fi ou 4G. Só o backup no Google Drive, a captura por notificação (opcional) e as compras pelo Google Play dependem de recursos do sistema ou internet.</p>
         </details>
 
         <details class="faq-item">
           <summary data-i18n="faq.q2">Preciso criar conta ou conectar meu banco?</summary>
-          <p data-i18n="faq.a2">Não. Você não precisa de e-mail, senha, CPF nem vínculo bancário. É só baixar, abrir e usar — sem anúncios e sem rastreadores.</p>
+          <p data-i18n="faq.a2">Não. Você não precisa de e-mail, senha, CPF nem vínculo bancário. É só baixar, abrir e usar — sem anúncios e sem rastreadores. O Google Drive é opcional (Pro) e usa apenas a sua conta Google.</p>
         </details>
 
         <details class="faq-item">
           <summary data-i18n="faq.q3">Onde meus dados ficam salvos? Eu posso escolher?</summary>
-          <p data-i18n="faq.a3">Sim, você decide onde salvar. Por padrão tudo fica apenas no seu aparelho, sem servidor próprio. Se quiser backup, pode exportar um arquivo para a pasta/serviço que preferir ou usar o backup criptografado opcional direto no seu Google Drive (Pro).</p>
+          <p data-i18n="faq.a3">Por padrão, tudo fica no banco local do seu celular, sem servidor próprio. No Pro, você pode criar backups criptografados com senha (AES-256-GCM) para salvar onde quiser ou enviar/restaurar cópias na sua própria conta do Google Drive.</p>
         </details>
 
         <details class="faq-item">
           <summary data-i18n="faq.q4">O que está incluído no plano gratuito?</summary>
-          <p data-i18n="faq.a4">Lançamento rápido de gastos e receitas, categorias, resumo do mês, contas a pagar com notificações no Android e tema Material You.</p>
+          <p data-i18n="faq.a4">Lançamentos ilimitados de gastos e receitas, múltiplas contas e carteiras, 10 moedas, categorias personalizadas com emojis, resumo do mês, busca e filtros em Registros, contas a pagar com lembretes locais, exportação em CSV e texto, captura por notificação experimental, PIN/biometria, bloqueio de capturas, modo discreto, Material You e 3 idiomas.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary data-i18n="faq.q5">O que o Prumo Pro inclui e quanto custa?</summary>
+          <p data-i18n="faq.a5">O Pro libera cofres de economia, cartões de crédito, a aba Análise completa (resumo, insights e gráficos), relatórios em PDF, limites por categoria, transferências entre contas e backup criptografado local/automático e no Google Drive. Preços de referência em BRL: Mensal R$ 9,90; Anual R$ 69,90 (Economize 41%, equivale a R$ 5,83/mês); Vitalício R$ 229,90 em pagamento único. O preço final é exibido pelo Google Play na sua moeda.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary data-i18n="faq.q6">O que é a captura por notificação experimental?</summary>
+          <p data-i18n="faq.a6">É um recurso opcional e experimental: com a permissão de acesso a notificações do Android, o Prumo lê apenas notificações de bancos compatíveis (Nubank, Itaú, Inter, Bradesco, Banco do Brasil e C6 Bank), processa tudo no aparelho, guarda só campos estruturados e nunca lança nada sem a sua confirmação.</p>
         </details>
       </div>
 

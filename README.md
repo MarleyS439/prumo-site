@@ -31,6 +31,7 @@ Este repositório hospeda o site público, o guia do usuário e as páginas lega
 
 - **Material You interativo:** preview em tempo real com 7 paletas de cores (`Azul`, `Roxo`, `Verde`, `Amarelo`, `Laranja`, `Rosa`, `Vermelho`) e alternância entre **Tema escuro** e **Tema claro**, trocando as capturas de tela automaticamente.
 - **Multilíngue:** seletor completo em **Português (PT-BR)**, **Inglês (EN)** e **Espanhol (ES)** (também via `?lang=pt-BR|en|es`).
+- **Conteúdo alinhado ao app v1.0.0:** planos atuais (Mensal R$ 9,90, Anual R$ 69,90 com economia de 41% e Vitalício R$ 229,90 em BRL de referência), recursos gratuitos e Pro, captura experimental por notificação, moedas, backup criptografado AES-256-GCM/Google Drive e páginas legais revisadas.
 - **SEO & Compartilhamento:** dados estruturados (`SoftwareApplication`, `WebSite`, `FAQPage`, `TechArticle`, `BreadcrumbList`), `sitemap.xml`, `robots.txt`, manifesto web e banner Open Graph (`1200×630`).
 
 ---
